@@ -24,3 +24,11 @@ Toàn khung chỉ chỉnh nhẹ: brightness +0.015, saturation 1.06, contrast 1.
 
 ## Âm thanh
 highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS. Chưa có nhạc nền (chờ chủ kênh gửi nhạc).
+
+## Kiểu vlog không voice (Video 01, 01/12/2026)
+- Dài theo yêu cầu (vd 20s), độ dài do nhạc quyết định thay cho voice. Nhạc nền tự tạo: `python3 pipeline/music.py <out.wav> <giây> 120` (ukulele + glockenspiel, vui tươi).
+- Cắt cảnh **đúng phách** (120 bpm = 0.5s/phách). Cảnh vẫn theo thứ tự quay.
+- Cảnh setup dài (trải phông, kết bóng, trang trí) → **tua nhanh bằng keyframe** (`render_clip.sh` mode `timelapse`); cảnh có bé → tốc độ thật.
+- Cắt cảnh: `edl.txt` dạng `n source start src_dur out_dur mode`, chạy `pipeline/render_clip.sh`.
+- Chữ tiếng Anh: hook đủ từ 0s, mỗi bước một ngôi sao đánh số + nhãn vàng, thẻ giấy phụ; cảnh cuối thẻ màu sage "see you at Tiny Snap Studio · book your little one's session".
+- SFX (bộ Lead With Zoe, chỉ để local trong `tai-nguyen/`): pop khi hiện bước, click lúc chụp thử, chime ở cảnh cuối. Loudnorm −14 LUFS rồi alimiter trước khi mã hoá AAC.

@@ -1,0 +1,11 @@
+# n  source        start  src_dur  out_dur  mode   (timelapse = chỉ dùng keyframe, tua nhanh; normal = tốc độ thật)
+01 IMG_0684.MOV    0      58       2.0      timelapse
+02 IMG_0687.MOV    0      239      3.0      timelapse
+03 IMG_0689.MOV    0      211      2.5      timelapse
+04 IMG_0691.MOV    49.6   3.0      1.5      normal
+05 IMG_0691.MOV    53.6   1.5      1.5      normal
+06 IMG_0695.MOV    0.0    2.0      2.0      normal
+07 IMG_0695.MOV    22.0   2.0      2.0      normal
+08 IMG_0695.MOV    24.6   2.0      2.0      normal
+09 IMG_0695.MOV    29.8   1.5      1.5      normal
+10 IMG_0695.MOV    33.7   2.0      2.0      normal
