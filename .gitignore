@@ -1,0 +1,14 @@
+work/
+.cache/
+
+
+__pycache__/
+*.mp4
+*.mov
+*.MOV
+*.m4a
+*.wav
+
+# Bộ tài nguyên có bản quyền (không được phát hành lại) — repo đang public
+tai-nguyen/
+.DS_Store
