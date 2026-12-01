@@ -1,0 +1,23 @@
+{
+  "ten_xuong": "Tiny Snap Studio",
+  "linh_vuc": "Studio chụp ảnh trẻ em — video vlog hậu trường buổi chụp, mẹo cho ba mẹ",
+  "language": "en",
+  "chat_language": "vi",
+  "_ghi_chu_ngon_ngu": "Video, script, caption bằng tiếng Anh. Trò chuyện với chủ kênh và Doc ý tưởng bằng tiếng Việt.",
+  "chu_kenh": {
+    "mo_ta": "[xác nhận] Chủ studio chụp ảnh trẻ em Tiny Snap Studio — chưa có mô tả chi tiết",
+    "xung_ho": "I – you"
+  },
+  "kenh_mau": [],
+  "content_plan_sheet_id": "",
+  "video": {"khung": "1080x1920", "do_dai_giay": [30, 60], "y_chinh": "2-3", "phong_cach": "vlog"},
+  "caption": {"hashtag_mac_dinh": []},
+  "drive": {
+    "goc": "1Nt0HNpFRUAGnus9vNBtflcX5gPR7O3ee",
+    "ke_hoach": "1OOWtq2pJGIS5DWH7sLo8f4djtgnb17kA",
+    "final_video": "1m7wHXgwvJQHZ4FT4kXWU6kExoa-ECU6x",
+    "logo": "1rlU3RB_3rb7Tcp9eotxAO-TdpR2WSxr4",
+    "footage_dau_tien": "1ZqWjl6lsjNL6Ah0nuWUiVlWzJQIvURXu"
+  },
+  "ban_do_url": "https://claude.ai/artifact/R3txSY4sHH9RCFXk81UFVu"
+}
