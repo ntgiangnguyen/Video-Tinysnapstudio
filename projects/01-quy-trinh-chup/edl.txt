@@ -1,39 +1,9 @@
-# Bản 2: jump cut, tốc độ thật (không tua). n source start src_dur out_dur mode
-# A. trải phông (0–2s)
-01 IMG_0684.MOV  0.5   0.5 0.5 normal
-02 IMG_0684.MOV  21.0  0.5 0.5 normal
-03 IMG_0684.MOV  27.0  0.5 0.5 normal
-04 IMG_0684.MOV  50.0  0.5 0.5 normal
-# B. kết bóng (2–5s)
-05 IMG_0687.MOV  3.0   0.5 0.5 normal
-06 IMG_0687.MOV  12.0  0.5 0.5 normal
-07 IMG_0687.MOV  70.0  0.5 0.5 normal
-08 IMG_0687.MOV  110.0 0.5 0.5 normal
-09 IMG_0687.MOV  152.0 0.5 0.5 normal
-10 IMG_0687.MOV  235.0 0.5 0.5 normal
-# C. đèn + neon (5–7s)
-11 IMG_0689.MOV  12.0  0.5 0.5 normal
-12 IMG_0689.MOV  38.0  0.5 0.5 normal
-13 IMG_0689.MOV  163.0 0.5 0.5 normal
-14 IMG_0689.MOV  205.0 0.5 0.5 normal
-# D. thử sáng (7–8.5s)
-15 IMG_0691.MOV  50.8  1.0 1.0 normal
-16 IMG_0691.MOV  55.0  0.5 0.5 normal
-# E. chụp bé trên set xanh (8.5–12.5s)
-17 IMG_0692.MOV  1.0   0.5 0.5 normal
-18 IMG_0692.MOV  4.0   0.5 0.5 normal
-19 IMG_0692.MOV  9.0   0.5 0.5 normal
-20 IMG_0692.MOV  22.0  0.5 0.5 normal
-21 IMG_0692.MOV  45.0  0.5 0.5 normal
-22 IMG_0692.MOV  84.0  0.5 0.5 normal
-23 IMG_0692.MOV  108.0 0.5 0.5 normal
-24 IMG_0692.MOV  134.0 0.5 0.5 normal
-# F. đập bánh cùng ba mẹ (12.5–16s)
-25 IMG_0695.MOV  1.0   0.5 0.5 normal
-26 IMG_0695.MOV  22.0  0.5 0.5 normal
-27 IMG_0695.MOV  24.6  0.5 0.5 normal
-28 IMG_0695.MOV  26.5  0.5 0.5 normal
-29 IMG_0695.MOV  30.2  0.5 0.5 normal
-30 IMG_0695.MOV  31.6  0.5 0.5 normal
-31 IMG_0695.MOV  34.0  0.5 0.5 normal
-# G. ảnh thành phẩm (16–20s) — xem photos.txt, mỗi ảnh 0.5s
+# Bản 3: mỗi cảnh ~3s, tốc độ thật, tổng 30s (nhạc 120 bpm, 3s = 6 phách). n source start src_dur out_dur mode
+01 IMG_0684.MOV  19.0  3.0 3.0 normal
+02 IMG_0687.MOV  9.5   3.0 3.0 normal
+03 IMG_0689.MOV  33.0  3.0 3.0 normal
+04 IMG_0691.MOV  50.5  3.0 3.0 normal
+05 IMG_0692.MOV  0.0   3.0 3.0 normal
+06 IMG_0692.MOV  20.0  3.0 3.0 normal
+07 IMG_0695.MOV  0.0   3.0 3.0 normal
+08 IMG_0695.MOV  22.0  3.0 3.0 normal
