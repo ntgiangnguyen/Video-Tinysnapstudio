@@ -39,8 +39,8 @@ ffmpeg -v error -y -i "$W/music.wav" \
 [m][a][b][c]amix=inputs=4:normalize=0,loudnorm=I=-14:TP=-2:LRA=11,aresample=48000,alimiter=limit=0.7:level=false,volume=-0.8dB,atrim=0:$DUR[out]" \
   -map "[out]" "$W/mix.wav"
 
-# 5) xuất — màu theo video mẫu chủ kênh gửi (sáng, trắng sạch, đỏ rực): LUT tạo bằng pipeline/match_grade.py
+# 5) xuất — tông ấm nhẹ cho không khí Noel (chủ kênh chọn, 06/12)
 ffmpeg -v error -y -i "$W/base.mp4" -framerate 30 -i "$W/frames/f_%05d.png" -i "$W/mix.wav" \
-  -filter_complex "[0:v]lut1d=file=$P/grade.cube,eq=saturation=1.04[v];[v][1:v]overlay=0:0:format=auto,format=yuv420p[o]" \
+  -filter_complex "[0:v]eq=brightness=0.01:saturation=1.08:contrast=1.03,colorbalance=rs=0.03:bs=-0.03:rm=0.02:bm=-0.02[v];[v][1:v]overlay=0:0:format=auto,format=yuv420p[o]" \
   -map "[o]" -map 2:a -c:v libx264 -preset slow -crf 20 -r 30 -c:a aac -b:a 192k -t $DUR -movflags +faststart "$W/final.mp4"
 ffprobe -v error -show_entries format=duration:stream=width,height,r_frame_rate -of compact "$W/final.mp4"

@@ -5,7 +5,7 @@
 |---|---|---|---|---|
 | 01 | A–Z of a kids photoshoot (vlog 20s) | Bản 3 — gửi trong chat | (không voice) | 30s, mỗi cảnh 3s, 8 cảnh từ 6/8 file quay + 4 ảnh thành phẩm; thiếu IMG_0690, IMG_0694 (Drive chặn hạn mức tải) |
 | 02 | Guess the final shot (định dạng viral A: set trống → bé → ảnh) | Bản 1 — gửi trong chat | (không voice) | 14s: hook 1,5s, 6 cảnh dựng set × 1s, bé cười 2,5s, flash → 2 ảnh thành phẩm |
-| 03 | Christmas mini session — LAST CALL | Bản 2 — gửi trong chat | (không voice) | 20s, 7 cảnh từ IMG_1215–1219; màu theo video mẫu chủ kênh; last call ngày cuối thứ Bảy 12/12, CTA DM "Christmas" |
+| 03 | Christmas mini session — LAST CALL | Bản 3 — gửi trong chat | (không voice) | 20s, 7 cảnh từ IMG_1215–1219; màu ấm như bản 1 (chủ kênh bỏ màu theo mẫu); last call ngày cuối thứ Bảy 12/12, CTA DM "Christmas" |
 
 ## Nhật ký việc
 | Ngày | Agent | Việc |
@@ -17,3 +17,4 @@
 | 03/12/2026 | dung-video | Video 02 bản 1: "Guess the final shot" 14s theo nghiên cứu viral (reveal, thấy thợ chụp, 8–20s, 1 dòng hook), -15.4 LUFS |
 | 06/12/2026 | dung-video | Video 03 bản 1: Christmas mini session 20s, 7 cảnh × 2–3,5s tốc độ thật, thẻ hook đỏ, -15.4 LUFS |
 | 06/12/2026 | dung-video | Video 03 bản 2: chỉnh màu khớp video mẫu (LUT match_grade), đổi thành LAST CALL — ngày cuối Sat Dec 12, DM "Christmas", -15.5 LUFS |
+| 06/12/2026 | dung-video | Video 03 bản 3: chủ kênh chê màu theo mẫu → quay lại tông ấm bản 1, giữ last call |
