@@ -33,3 +33,12 @@ highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS. Chưa có n
 - Cắt cảnh: `edl.txt` dạng `n source start src_dur out_dur mode`, chạy `pipeline/render_clip.sh`.
 - Chữ tiếng Anh: hook đủ từ 0s, mỗi bước một ngôi sao đánh số + nhãn vàng, thẻ giấy phụ; cảnh cuối thẻ màu sage "see you at Tiny Snap Studio · book your little one's session".
 - SFX (bộ Lead With Zoe, chỉ để local trong `tai-nguyen/`): pop khi hiện bước, click lúc chụp thử, chime ở cảnh cuối. Loudnorm −14 LUFS rồi alimiter trước khi mã hoá AAC.
+
+## Màu (chủ kênh góp ý 06/12/2026, Video 03)
+- Tông màu chủ kênh thích: **sáng, trong, tường trắng sạch hơi lạnh (không ám vàng), đỏ – xanh rực, vùng tối nâng nhẹ, tương phản thấp**.
+- Cách làm: khớp màu theo video mẫu chủ kênh gửi bằng `python3 pipeline/match_grade.py <video_mau> <base.mp4> <grade.cube> 0.85`, rồi `-vf lut1d=file=grade.cube,eq=saturation=1.04`. LUT đã làm cho set Noel: `projects/03-christmas-mini/grade.cube` (dùng lại được cho footage cùng studio, cùng ánh sáng).
+- Mục tiêu đo được: độ sáng TB khung hình ~155, vùng trắng RGB ~(236, 238, 238).
+
+## Video khuyến mãi / last call (Video 03, 06/12/2026)
+- Hook 0–3,5s là thẻ đỏ "LAST CALL" + ưu đãi + **ngày cụ thể**; nhãn vàng nhắc ngày giữ suốt giữa video; 3,5s cuối là CTA lớn (DM "<từ khoá>") kèm ngày.
+- Chỉ ghi thông tin chủ kênh đã đưa (ngày, từ khoá DM) — không tự bịa giá, số suất còn lại.
