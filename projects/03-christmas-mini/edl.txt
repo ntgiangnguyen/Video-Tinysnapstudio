@@ -1,0 +1,8 @@
+# n  src            start  dur   (120 bpm, 1 phách = 0,5s; theo thứ tự quay)
+01 IMG_1215.MOV   3.0    3.5   # bé vẫy tay ở bàn trà, chó ngồi cạnh — hook
+02 IMG_1216.MOV   3.0    3.0   # bé ngồi ghế cười
+03 IMG_1217.MOV   0.5    2.5   # toàn cảnh set, bé + chó trên thảm
+04 IMG_1217.MOV   4.2    3.0   # bé đứng dậy, chập chững về phía máy
+05 IMG_1218.MOV   2.5    3.0   # bé ngồi với gấu bông và chó
+06 IMG_1219.MOV   1.0    2.0   # bé với tay chạm quả châu
+07 IMG_1219.MOV   7.3    3.0   # bé quay lại cười — kết

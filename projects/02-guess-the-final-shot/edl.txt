@@ -1,0 +1,9 @@
+# n  src            start  dur   (cắt 120 bpm, 1 phách = 0,5s)
+01 IMG_0684.MOV   2.0    1.5   # phông trống — hook
+02 IMG_0687.MOV   22.0   1.0   # bắt đầu kết bóng
+03 IMG_0687.MOV   58.0   1.0   # cụm bóng dài ra
+04 IMG_0687.MOV   118.0  1.0   # hai người cùng làm
+05 IMG_0689.MOV   21.0   1.0   # rải đèn
+06 IMG_0689.MOV   207.0  1.0   # neon "One" đã sáng
+07 IMG_0691.MOV   45.0   1.0   # thợ chụp nâng máy
+08 IMG_0692.MOV   18.5   2.5   # bé cười, bong bóng

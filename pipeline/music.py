@@ -1,5 +1,6 @@
 """Tạo nhạc nền vui tươi (ukulele + glockenspiel + bass + vỗ tay), tự tổng hợp — không dùng mẫu có bản quyền.
-usage: python3 pipeline/music.py <out.wav> [giây=20] [bpm=120] [seed=1]
+usage: python3 pipeline/music.py <out.wav> [giây=20] [bpm=120] [seed=1] [xmas]
+   xmas: thêm chuông xe tuần lộc (sleigh bells) cho video Giáng sinh
 Nhịp cố định => điểm cắt cảnh nên rơi đúng phách (60/bpm giây)."""
 import sys, wave
 import numpy as np
@@ -9,9 +10,10 @@ out = sys.argv[1]
 DUR = float(sys.argv[2]) if len(sys.argv) > 2 else 20.0
 BPM = float(sys.argv[3]) if len(sys.argv) > 3 else 120.0
 rng = np.random.default_rng(int(sys.argv[4]) if len(sys.argv) > 4 else 1)
+XMAS = len(sys.argv) > 5 and sys.argv[5] == "xmas"
 B = 60 / BPM                      # 1 phách
 N = int(SR * (DUR + 2))
-mix = {k: np.zeros(N) for k in ("uke", "glock", "bass", "drum")}
+mix = {k: np.zeros(N) for k in ("uke", "glock", "bass", "drum", "bells")}
 
 hz = lambda m: 440 * 2 ** ((m - 69) / 12)
 
@@ -63,6 +65,18 @@ def clap():
     return 0.5 * x * e
 
 
+def sleigh(vel):
+    """chuông xe tuần lộc: vài quả chuông nhỏ kim loại (partial không hài hoà) + tiếng xóc"""
+    n = int(0.22 * SR); t = np.arange(n) / SR; s = np.zeros(n)
+    for _ in range(5):
+        f0 = rng.uniform(2600, 4200); o = rng.uniform(0, 0.012)
+        tt = np.maximum(0, t - o)
+        for k, a in ((1, 1), (2.37, .5), (3.9, .3)):
+            s += a * np.sin(2 * np.pi * f0 * k * tt) * np.exp(-tt * rng.uniform(18, 30)) * (t >= o)
+    s += 0.6 * np.diff(noise(n + 1)) * np.exp(-t * 40)
+    return vel * 0.05 * s
+
+
 def shaker(vel):
     n = int(0.07 * SR); x = np.diff(np.diff(noise(n + 2)))
     return vel * 0.12 * x * env(n, 0.01, 0.025)
@@ -99,6 +113,8 @@ for bar in range(bars):
                 add("drum", t0 + b * B, clap())
             for k in range(8):
                 add("drum", t0 + k * B / 2, shaker(1.0 if k % 2 else 0.6))
+                if XMAS:
+                    add("bells", t0 + k * B / 2, sleigh(1.0 if k in (2, 6) else 0.55))
         else:
             add("drum", t0, kick())
     if last:
@@ -111,7 +127,7 @@ for bar in range(bars):
             if half <= b < half + 4:
                 add("glock", t0 + (b - half) * B, glock(m, 1.2, 0.8 if bar else 0.6))
 
-gain = {"uke": 0.30, "glock": 0.22, "bass": 0.28, "drum": 0.45}
+gain = {"uke": 0.30, "glock": 0.26 if XMAS else 0.22, "bass": 0.28, "drum": 0.45, "bells": 0.5}
 y = sum(gain[k] * mix[k] for k in mix)
 # delay nhẹ cho glock
 d = int(0.375 * SR); g = np.zeros(N); g[d:] = mix["glock"][:-d] * 0.18; y += g * 0.22
