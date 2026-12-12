@@ -8,7 +8,7 @@
 | 03 | Christmas mini session — LAST CALL | Bản 3 — gửi trong chat | (không voice) | 20s, 7 cảnh từ IMG_1215–1219; màu ấm như bản 1 (chủ kênh bỏ màu theo mẫu); last call ngày cuối thứ Bảy 12/12, CTA DM "Christmas" |
 | 04 | 2 set Noel: bé + LAST CALL, rồi tour set sofa (ghép) | Bản 2 — gửi trong chat | (không voice) | 42,5s: Video 03 bản 3 (20s) trước, tour set sofa trắng chủ kênh gửi (22,5s, đã xoá chữ POV in sẵn) sau; nhạc liền mạch có chuông Noel |
 | 05 | Christmas newborn — hậu trường → ảnh final | Bản 2 — gửi trong chat | (không voice) | 20s, CHỈ set đỏ Noel (IMG_1454–1455) → 7 ảnh final, CTA DM; bỏ set gấu hồng (không phải set Noel) |
-| 06 | Twinkle or no twinkle? (so sánh chỉnh ảnh) | Bản 2 — gửi trong chat | (không voice) | 12s, 4 ảnh: 3392 → 3389 → quét sang 3389 lấp lánh → kết 3392 lấp lánh "✨ or 🤍 ?"; chữ ngắn |
+| 06 | Twinkle or no twinkle? (so sánh chỉnh ảnh) | Bản 3 — gửi trong chat | (không voice) | 12s, 4 ảnh theo cặp: 3392 classic → quét sang 3392 twinkle, 3389 classic → quét sang 3389 twinkle, kết "✨ or 🤍 ?"; chữ ngắn |
 | 08 | Christmas newborn — hậu trường 45s (clip dài) | Bản 3 — gửi trong chat | (không voice) | 45s từ IMG_1453: hook mở bằng cận bé cười "sleepy smiles 🥹 · first Christmas", chỉ cảnh chủ kênh (áo xám), bỏ người áo sọc, gom 9 đoạn bé cười → 7 ảnh final (projects/08-christmas-newborn-bts) |
 | P1–P3 | Post Instagram Christmas newborn (4:5) | Gửi trong chat | — | P1 carousel 5 ảnh "baby's first Christmas"; P2 carousel 2 ảnh twinkle; P3 ảnh đơn "bonnet or flower crown?" (chỉ set đỏ) (projects/07-posts-christmas-newborn) |
 
@@ -34,3 +34,4 @@
 | 12/12/2026 | dung-video | Video 08 bản 2: bỏ cảnh giường trống dài, hook cận bé cười, chỉ cảnh chủ kênh áo xám, gom hết đoạn bé cười, -13.3 LUFS |
 | 12/12/2026 | dung-video | Video 08 bản 3: chữ mở đầu rút gọn còn "sleepy smiles 🥹 · first Christmas" |
 | 12/12/2026 | dung-video | Video 06 bản 2: bỏ ảnh thứ 2 (3392 lấp lánh), còn 4 ảnh, chữ rút gọn, -15.3 LUFS |
+| 12/12/2026 | dung-video | Video 06 bản 3: xếp theo cặp classic → twinkle cho từng tấm, -14.4 LUFS |
