@@ -1,0 +1,20 @@
+# Video 08 — hậu trường Christmas newborn 45s, CHỈ set đỏ, nguồn IMG_1453.MOV (clip dài 17:44)
+# n source start dur [zoom cx cy] ; dòng P = ảnh: P n photo dur rot. 90 bpm: 1 phách 0.667s, 1 nhịp 2.667s
+01 IMG_1453.MOV   2.0   5.333               # giường đỏ trống (chữ mở đầu)
+02 IMG_1453.MOV  22.0   2.667               # đặt bé vào giường
+03 IMG_1453.MOV  36.0   2.667  1.6 0.35 0.22  # tay tạo dáng, phóng vừa
+04 IMG_1453.MOV  56.6   4.000  2.4 0.40 0.30  # cận: bé mở mắt, nhoẻn cười
+05 IMG_1453.MOV  84.0   2.667  2.0 0.38 0.27  # bé ngủ, tay ôm má
+06 IMG_1453.MOV  95.0   2.667               # tạo dáng (toàn cảnh)
+07 IMG_1453.MOV 115.5   4.000  2.4 0.40 0.30  # cận mặt bé ngủ
+08 IMG_1453.MOV 126.5   2.667  1.5 0.15 0.25  # thêm cây thông nhỏ (phóng, cắt bỏ người bên phải)
+10 IMG_1453.MOV 194.5   4.000  3.0 0.45 0.33  # cận mặt bé, khoé miệng cười
+09 IMG_1453.MOV 160.0   2.667  1.6 0.35 0.22  # chỉnh tay bé
+11 IMG_1453.MOV 201.5   2.667  2.4 0.46 0.32  # bé ngủ ngon
+P  12 3389tw     1.333  -2
+P  13 3392tw     1.333   2
+P  14 3400       1.333  -1.5
+P  15 3402       1.333   2
+P  16 3410       1.333  -2
+P  17 3413       1.333   1.5
+P  18 3418b      1.334  -1.5
