@@ -7,7 +7,7 @@ P=$ROOT/projects/06-twinkle-or-not
 W=$ROOT/work/06-twinkle-or-not
 PH=$ROOT/work/05-christmas-newborn/photos
 SND="$ROOT/tai-nguyen/My Video Editing/assets/sounds/Sounds"
-DUR=12
+DUR=16
 mkdir -p "$W/seg" "$W/frames"
 
 # 1) mỗi ảnh -> clip tĩnh: nền là chính ảnh làm mờ, ảnh 900x1350 ở (90,480)
@@ -17,13 +17,16 @@ still() {  # name photo dur
 [0:v]scale=900:1350:force_original_aspect_ratio=increase,crop=900:1350[fg];\
 [bg][fg]overlay=90:480,format=yuv420p,setsar=1" -t $3 -r 30 -c:v libx264 -preset fast -crf 16 "$W/seg/$1.mp4" < /dev/null
 }
-# Bản 3 (12/12): 4 ảnh theo cặp classic → twinkle: 3392 → 3392tw2, rồi 3389 → 3389tw
-still a 3392 3.0; still b 3392tw2 3.4; still c 3389 2.8; still d 3389tw 4.4
+# Bản 4 (12/12): cặp classic → twinkle (3392, 3389), rồi 4 ảnh final đeo headband cầm quà (không twinkle)
+still a 3392 3.0; still b 3392tw2 3.4; still c 3389 2.8; still d 3389tw 2.5
+still e 3410 1.5; still f 3412 1.5; still g 3413 1.5; still h 3418b 2.6
 
 # 2) quét lộ lấp lánh (wiperight 0.6s) + chuyển mờ giữa 2 ảnh
-ffmpeg -v error -y -i "$W/seg/a.mp4" -i "$W/seg/b.mp4" -i "$W/seg/c.mp4" -i "$W/seg/d.mp4" -filter_complex "\
+ffmpeg -v error -y $(for x in a b c d e f g h; do echo -i $W/seg/$x.mp4; done) -filter_complex "\
 [0][1]xfade=transition=wiperight:duration=0.6:offset=2.4[x1];[x1][2]xfade=transition=fade:duration=0.4:offset=5.4[x2];\
-[x2][3]xfade=transition=wiperight:duration=0.6:offset=7.6,format=yuv420p[v]" \
+[x2][3]xfade=transition=wiperight:duration=0.6:offset=7.6[x3];[x3][4]xfade=transition=fade:duration=0.3:offset=9.8[x4];\
+[x4][5]xfade=transition=fade:duration=0.3:offset=11.0[x5];[x5][6]xfade=transition=fade:duration=0.3:offset=12.2[x6];\
+[x6][7]xfade=transition=fade:duration=0.3:offset=13.4,format=yuv420p[v]" \
   -map "[v]" -c:v libx264 -preset fast -crf 16 -r 30 "$W/base.mp4"
 
 # 3) đồ hoạ
@@ -36,7 +39,7 @@ python3 "$ROOT/pipeline/music.py" "$W/music.wav" $DUR 120 3 xmas
 d() { echo "adelay=$1|$1"; }
 ffmpeg -v error -y -i "$W/music.wav" -i "$SND/Swishes/21-soft-slide.wav" -i "$SND/Chimes/31-gentle-success.wav" \
   -filter_complex "[0]volume=0.8[m];[1]asplit=2[s1][s2];[2]asplit=3[k1][k2][k3];\
-[s1]$(d 2400),volume=0.5[a1];[s2]$(d 7600),volume=0.5[a2];[k1]$(d 2700),volume=0.4[b1];[k2]$(d 7900),volume=0.4[b2];[k3]$(d 9600),volume=0.4[b3];\
+[s1]$(d 2400),volume=0.5[a1];[s2]$(d 7600),volume=0.5[a2];[k1]$(d 2700),volume=0.4[b1];[k2]$(d 7900),volume=0.4[b2];[k3]$(d 13600),volume=0.4[b3];\
 [m][a1][a2][b1][b2][b3]amix=inputs=6:normalize=0,loudnorm=I=-14:TP=-2:LRA=11,aresample=48000,alimiter=limit=0.5:level=false,volume=0.8dB,atrim=0:$DUR[out]" \
   -map "[out]" "$W/mix.wav"
 
