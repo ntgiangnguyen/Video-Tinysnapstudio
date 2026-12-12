@@ -55,3 +55,4 @@ highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS. Chưa có n
 
 ## Kiểm tra set trước khi gộp (chủ kênh nhắc 12/12/2026)
 - Clip/ảnh cùng một bé chưa chắc cùng một set/chủ đề. Set gấu bông hồng (IMG_1458–1464, ảnh 193A3513) KHÔNG phải set Noel. Nội dung theo mùa chỉ dùng đúng set đó; chưa chắc thì hỏi chủ kênh.
+- Chữ hook mở đầu: thật ngắn, 2–3 chữ + 1 dòng nhỏ (vd "sleepy smiles 🥹 · first Christmas"). Chủ kênh không thích câu dài (12/12).
