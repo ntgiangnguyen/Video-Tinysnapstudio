@@ -1,5 +1,10 @@
-# n photo out_dur rot — ảnh thành phẩm cuối video (24–30s), chỉ ảnh có bé (bỏ ảnh gia đình)
-09 193A6989 1.5 -3
-10 193A7290 1.5 2
-11 193A7395 1.0 -2
-12 193A7403 2.0 1.5
+# n photo out_dur rot — ảnh thành phẩm cuối video (24–33s), chỉ ảnh có bé (bỏ ảnh gia đình)
+# bản 6: thêm ảnh set backdrop xanh trước, rồi set trắng (đập bánh)
+09 193A6920 1.0 -2
+10 193A6989 1.0 2
+11 193A7031 1.0 -2.5
+12 193A6962 1.0 1.5
+13 193A7062 1.0 -1.5
+14 193A7290 1.0 2
+15 193A7395 1.0 -2
+16 193A7403 2.0 1.5

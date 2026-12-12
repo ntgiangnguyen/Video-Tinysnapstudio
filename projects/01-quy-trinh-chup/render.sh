@@ -1,12 +1,12 @@
 #!/bin/bash
-# Video 01 bản 5 — A–Z một buổi chụp (chỉ bé + hậu trường, không mặt ba mẹ, cận mặt bé). 30s, 9:16.
+# Video 01 bản 5 — A–Z một buổi chụp (chỉ bé + hậu trường, không mặt ba mẹ, cận mặt bé). 33s, 9:16 (bản 6: thêm ảnh set xanh).
 # usage: bash projects/01-quy-trinh-chup/render.sh
 set -e
 ROOT=$(cd "$(dirname "$0")/../.." && pwd)
 P=$ROOT/projects/01-quy-trinh-chup
 W=$ROOT/work/01-quy-trinh-chup
 SND="$ROOT/tai-nguyen/My Video Editing/assets/sounds/Sounds"
-DUR=30
+DUR=33
 mkdir -p "$W/seg" "$W/frames"; rm -f "$W"/seg/*.mp4
 
 # 1) cảnh quay — tốc độ thật; có zoom thì phóng quanh (cx, cy)
@@ -42,10 +42,10 @@ node "$ROOT/pipeline/gfx/render.js" "$W/overlay.html" "$W/frames" 30 0 $((DUR*30
 python3 "$ROOT/pipeline/music.py" "$W/music.wav" $DUR 120 1
 d() { echo "adelay=$1|$1"; }
 ffmpeg -v error -y -i "$W/music.wav" -i "$SND/Pops/11-bubble-pop.wav" -i "$SND/Clicks/01-soft-ui-click.wav" -i "$SND/Chimes/31-gentle-success.wav" \
-  -filter_complex "[0]volume=0.8[m];[1]asplit=6[p1][p2][p3][p4][p5][p6];[2]asplit=4[c1][c2][c3][c4];\
-[p1]$(d 100),volume=0.0[a1];[p2]$(d 3050),volume=0.5[a2];[p3]$(d 6050),volume=0.5[a3];[p4]$(d 9050),volume=0.5[a4];[p5]$(d 12050),volume=0.5[a5];[p6]$(d 18050),volume=0.5[a6];\
-[c1]$(d 10000),volume=0.8[b1];[c2]$(d 24000),volume=0.8[b2];[c3]$(d 25500),volume=0.8[b3];[c4]$(d 27000),volume=0.8[b4];[3]$(d 28050),volume=0.5[e];\
-[m][a1][a2][a3][a4][a5][a6][b1][b2][b3][b4][e]amix=inputs=12:normalize=0,loudnorm=I=-14:TP=-2:LRA=11,aresample=48000,alimiter=limit=0.7:level=false,volume=-0.8dB,atrim=0:$DUR[out]" \
+  -filter_complex "[0]volume=0.8[m];[1]asplit=5[p2][p3][p4][p5][p6];[2]asplit=9[c1][c2][c3][c4][c5][c6][c7][c8][c9];\
+[p2]$(d 3050),volume=0.5[a2];[p3]$(d 6050),volume=0.5[a3];[p4]$(d 9050),volume=0.5[a4];[p5]$(d 12050),volume=0.5[a5];[p6]$(d 18050),volume=0.5[a6];\
+[c1]$(d 10000),volume=0.8[b1];[c2]$(d 24000),volume=0.8[b2];[c3]$(d 25000),volume=0.8[b3];[c4]$(d 26000),volume=0.8[b4];[c5]$(d 27000),volume=0.8[b5];[c6]$(d 28000),volume=0.8[b6];[c7]$(d 29000),volume=0.8[b7];[c8]$(d 30000),volume=0.8[b8];[c9]$(d 31000),volume=0.8[b9];[3]$(d 31050),volume=0.5[e];\
+[m][a2][a3][a4][a5][a6][b1][b2][b3][b4][b5][b6][b7][b8][b9][e]amix=inputs=16:normalize=0,loudnorm=I=-14:TP=-2:LRA=11,aresample=48000,alimiter=limit=0.7:level=false,volume=-0.8dB,atrim=0:$DUR[out]" \
   -map "[out]" "$W/mix.wav"
 
 # 6) xuất
