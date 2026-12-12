@@ -7,6 +7,9 @@
 | 02 | Guess the final shot (định dạng viral A: set trống → bé → ảnh) | Bản 1 — gửi trong chat | (không voice) | 14s: hook 1,5s, 6 cảnh dựng set × 1s, bé cười 2,5s, flash → 2 ảnh thành phẩm |
 | 03 | Christmas mini session — LAST CALL | Bản 3 — gửi trong chat | (không voice) | 20s, 7 cảnh từ IMG_1215–1219; màu ấm như bản 1 (chủ kênh bỏ màu theo mẫu); last call ngày cuối thứ Bảy 12/12, CTA DM "Christmas" |
 | 04 | 2 set Noel: bé + LAST CALL, rồi tour set sofa (ghép) | Bản 2 — gửi trong chat | (không voice) | 42,5s: Video 03 bản 3 (20s) trước, tour set sofa trắng chủ kênh gửi (22,5s, đã xoá chữ POV in sẵn) sau; nhạc liền mạch có chuông Noel |
+| 05 | Christmas newborn — hậu trường → ảnh final | Bản 1 — gửi trong chat | (không voice) | 25s: set đỏ Noel (IMG_1454–1455) → ảnh final, set hồng (IMG_1458–1463) → ảnh final, montage 4 ảnh, CTA DM |
+| 06 | Twinkle or no twinkle? (so sánh chỉnh ảnh) | Bản 1 — gửi trong chat | (không voice) | 12s: ảnh 3392/3389 bản thường → quét sang bản lấp lánh, kết "comment ✨ or 🤍" |
+| P1–P3 | Post Instagram Christmas newborn (4:5) | Gửi trong chat | — | P1 carousel 5 ảnh "baby's first Christmas"; P2 carousel 2 ảnh twinkle; P3 ảnh đơn "one session, two looks" (projects/07-posts-christmas-newborn) |
 
 ## Nhật ký việc
 | Ngày | Agent | Việc |
@@ -24,3 +27,4 @@
 | 06/12/2026 | dung-video | Video 03 bản 3: chủ kênh chê màu theo mẫu → quay lại tông ấm bản 1, giữ last call |
 | 06/12/2026 | dung-video | Video 04: ghép tour set Noel (video chủ kênh) + Video 03 LAST CALL, 42,5s, nhạc mới liền mạch, -14.6 LUFS |
 | 06/12/2026 | dung-video | Video 04 bản 2: đưa video bé lên đầu, xoá chữ in sẵn trong video tour (pipeline/remove_text.py — lấy nền từ khung lân cận), -14.7 LUFS |
+| 12/12/2026 | dung-video | Christmas newborn: Video 05 (BTS → final, 25s), Video 06 (twinkle or no twinkle, 12s), 3 bài post 4:5 |

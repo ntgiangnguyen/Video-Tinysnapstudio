@@ -1,0 +1,55 @@
+"""3 bài post Instagram 4:5 (1080×1350) từ ảnh final Christmas newborn.
+Chạy: python3 posts.py  ->  work/07-posts-christmas-newborn/post<N>_<k>.jpg (chụp HTML bằng Playwright)."""
+import os, glob, json, subprocess
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+PH = os.path.join(ROOT, "work", "05-christmas-newborn", "photos")
+OUT = os.path.join(ROOT, "work", "07-posts-christmas-newborn"); os.makedirs(OUT, exist_ok=True)
+F = os.path.join(ROOT, ".cache", "fonts")
+ff = lambda pat: "file://" + glob.glob(f"{F}/*/**/files/{pat}", recursive=True)[0]
+CSS = f"""@font-face{{font-family:Playfair;font-style:italic;src:url('{ff('playfair-display-latin-400-italic.woff2')}')}}
+@font-face{{font-family:Mont;font-weight:500;src:url('{ff('montserrat-latin-500-normal.woff2')}')}}
+*{{margin:0;box-sizing:border-box}} body{{width:1080px;height:1350px;position:relative;overflow:hidden;background:#3a0d10}}
+.ph{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}}
+.t{{position:absolute;left:0;right:0;text-align:center;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.45),0 0 30px rgba(0,0,0,.3)}}
+.ttl{{font-family:Playfair;font-style:italic;font-size:96px;line-height:1.05}}
+.caps{{font-family:Mont;font-weight:500;font-size:28px;letter-spacing:7px;text-transform:uppercase;margin-top:12px}}
+.rule{{width:220px;height:2px;background:#fff;margin:22px auto}}
+.sub{{font-family:Mont;font-weight:500;font-size:30px}}
+.emo{{font-family:'Noto Color Emoji';font-size:38px;margin-top:12px;letter-spacing:10px;text-shadow:none}}
+.pill{{display:inline-block;padding:12px 34px;border-radius:40px;background:rgba(20,10,10,.55);font-family:Mont;font-weight:500;
+  font-size:34px;letter-spacing:4px;text-transform:uppercase;color:#fff;text-shadow:none}}
+.shade{{position:absolute;left:0;right:0;height:520px}}"""
+img = lambda name, pos="50% 40%", extra="": f'<img class="ph" src="file://{PH}/{name}.jpg" style="object-position:{pos};{extra}">'
+pages = {}
+
+# Post 1 — carousel "baby's first Christmas": bìa + 4 ảnh
+pages["post1_1"] = (img("3389tw", "50% 30%") +
+    '<div class="shade" style="bottom:0;background:linear-gradient(transparent,rgba(30,5,8,.75))"></div>'
+    '<div class="t" style="bottom:90px"><div class="ttl">baby&rsquo;s first Christmas</div><div class="caps">newborn session &middot; Tiny Snap Studio</div>'
+    '<div class="emo">🎄🤍</div></div>')
+for k, (n, pos) in enumerate([("3400", "50% 35%"), ("3402", "50% 30%"), ("3410", "50% 35%"), ("3418b", "50% 35%")], 2):
+    pages[f"post1_{k}"] = img(n, pos)
+
+# Post 2 — carousel "twinkle or no twinkle?": 2 ảnh cùng góc
+for k, (n, lab) in enumerate([("3392", "classic"), ("3392tw", "+ twinkle ✨")], 1):
+    pages[f"post2_{k}"] = (img(n, "50% 30%") +
+        '<div class="shade" style="top:0;height:360px;background:linear-gradient(rgba(30,5,8,.6),transparent)"></div>'
+        '<div class="t" style="top:70px"><div class="ttl" style="font-size:80px">twinkle or no twinkle?</div>'
+        f'<div class="caps">swipe &rarr; &middot; {k}/2</div></div>'
+        f'<div class="t" style="bottom:70px"><span class="pill">{lab}</span></div>')
+
+# Post 3 — 1 bài đơn "one session, two looks": set hồng (trên) + set đỏ (dưới)
+pages["post3_1"] = (
+    f'<div style="position:absolute;left:0;top:0;width:1080px;height:675px;overflow:hidden">{img("3513a", "50% 55%")}</div>'
+    f'<div style="position:absolute;left:0;top:675px;width:1080px;height:675px;overflow:hidden">{img("3413", "50% 28%")}</div>'
+    '<div style="position:absolute;left:0;right:0;top:575px;height:200px;background:linear-gradient(transparent,rgba(40,10,14,.55) 40%,rgba(40,10,14,.55) 60%,transparent)"></div>'
+    '<div class="t" style="top:610px"><div class="ttl" style="font-size:72px">one session, two looks</div>'
+    '<div class="caps" style="font-size:24px">soft pink &middot; christmas red</div></div>')
+
+for name, body in pages.items():
+    open(f"{OUT}/{name}.html", "w").write(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}</body></html>')
+js = """const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1350}});
+for(const n of %s){await p.goto('file://%s/'+n+'.html');await p.waitForTimeout(400);await p.screenshot({path:'%s/'+n+'.jpg',type:'jpeg',quality:92});}
+await b.close();})();""" % (json.dumps(list(pages)), OUT, OUT)
+subprocess.run(["node", "-e", js], check=True)
+print("\n".join(f"{OUT}/{n}.jpg" for n in pages))
