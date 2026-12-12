@@ -1,20 +1,25 @@
-# Video 08 — hậu trường Christmas newborn 45s, CHỈ set đỏ, nguồn IMG_1453.MOV (clip dài 17:44)
+# Video 08 bản 2 — hậu trường Christmas newborn 45s, CHỈ set đỏ, nguồn IMG_1453.MOV (clip dài 17:44)
+# Chủ kênh 12/12: mở đầu ngắn, chỉ cảnh có chủ kênh (áo xám), không người áo sọc, lấy hết đoạn bé cười, hook thu hút.
 # n source start dur [zoom cx cy] ; dòng P = ảnh: P n photo dur rot. 90 bpm: 1 phách 0.667s, 1 nhịp 2.667s
-01 IMG_1453.MOV   2.0   5.333               # giường đỏ trống (chữ mở đầu)
-02 IMG_1453.MOV  22.0   2.667               # đặt bé vào giường
-03 IMG_1453.MOV  36.0   2.667  1.6 0.35 0.22  # tay tạo dáng, phóng vừa
-04 IMG_1453.MOV  56.6   4.000  2.4 0.40 0.30  # cận: bé mở mắt, nhoẻn cười
-05 IMG_1453.MOV  84.0   2.667  2.0 0.38 0.27  # bé ngủ, tay ôm má
-06 IMG_1453.MOV  95.0   2.667               # tạo dáng (toàn cảnh)
-07 IMG_1453.MOV 115.5   4.000  2.4 0.40 0.30  # cận mặt bé ngủ
-08 IMG_1453.MOV 126.5   2.667  1.5 0.15 0.25  # thêm cây thông nhỏ (phóng, cắt bỏ người bên phải)
-10 IMG_1453.MOV 194.5   4.000  3.0 0.45 0.33  # cận mặt bé, khoé miệng cười
-09 IMG_1453.MOV 160.0   2.667  1.6 0.35 0.22  # chỉnh tay bé
-11 IMG_1453.MOV 201.5   2.667  2.4 0.46 0.32  # bé ngủ ngon
-P  12 3389tw     1.333  -2
-P  13 3392tw     1.333   2
-P  14 3400       1.333  -1.5
-P  15 3402       1.333   2
-P  16 3410       1.333  -2
-P  17 3413       1.333   1.5
-P  18 3418b      1.334  -1.5
+01 IMG_1453.MOV  121.3  2.667  2.6 0.36 0.29    # HOOK: bé cười trong giấc ngủ (cận)
+02 IMG_1453.MOV   18.5  2.000                   # mình (áo xám) tới bên giường
+03 IMG_1453.MOV   34.0  2.667  1.1 0.3 0.45     # mình tạo dáng cho bé (toàn cảnh)
+04 IMG_1453.MOV   56.9  2.667  2.4 0.44 0.26    # bé mở mắt, nhoẻn cười
+05 IMG_1453.MOV   93.2  2.667  2.6 0.46 0.29    # bé cười khi ngủ
+06 IMG_1453.MOV   98.0  2.000  1.1 0.3 0.45     # mình chỉnh tay bé
+07 IMG_1453.MOV  107.2  1.333  2.6 0.44 0.29    # bé cười
+08 IMG_1453.MOV  129.2  2.667  2.6 0.40 0.29    # bé cười
+09 IMG_1453.MOV  134.5  1.333  2.6 0.42 0.29    # bé nhếch môi
+10 IMG_1453.MOV  140.0  2.667  1.1 0.3 0.45     # mình tạo dáng (toàn cảnh)
+11 IMG_1453.MOV  144.3  2.667  2.0 0.45 0.24    # tay mình vuốt đầu bé
+12 IMG_1453.MOV  157.8  4.000  2.2 0.44 0.25    # bé mở mắt nhìn quanh
+13 IMG_1453.MOV  188.9  2.667  2.6 0.42 0.27    # bé cười
+14 IMG_1453.MOV  197.0  1.333  2.8 0.41 0.28    # bé cười mỉm
+15 IMG_1453.MOV  204.7  2.667  2.6 0.40 0.28    # bé cười
+P  16 3389tw    1.333  -2
+P  17 3392tw    1.333  2
+P  18 3400      1.333  -1.5
+P  19 3402      1.333  2
+P  20 3410      1.333  -2
+P  21 3413      1.333  1.5
+P  22 3418b     1.334  -1.5

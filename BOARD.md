@@ -9,7 +9,7 @@
 | 04 | 2 set Noel: bé + LAST CALL, rồi tour set sofa (ghép) | Bản 2 — gửi trong chat | (không voice) | 42,5s: Video 03 bản 3 (20s) trước, tour set sofa trắng chủ kênh gửi (22,5s, đã xoá chữ POV in sẵn) sau; nhạc liền mạch có chuông Noel |
 | 05 | Christmas newborn — hậu trường → ảnh final | Bản 2 — gửi trong chat | (không voice) | 20s, CHỈ set đỏ Noel (IMG_1454–1455) → 7 ảnh final, CTA DM; bỏ set gấu hồng (không phải set Noel) |
 | 06 | Twinkle or no twinkle? (so sánh chỉnh ảnh) | Bản 1 — gửi trong chat | (không voice) | 12s: ảnh 3392/3389 bản thường → quét sang bản lấp lánh, kết "comment ✨ or 🤍" |
-| 08 | Christmas newborn — hậu trường 45s (clip dài) | Bản 1 — gửi trong chat | (không voice) | 45s từ IMG_1453 (17:44, 0–213s): 11 cảnh set đỏ, zoom mặt bé cười/ngủ → 7 ảnh final; chữ chỉ mở đầu + kết; nhạc hộp nhạc mới (projects/08-christmas-newborn-bts) |
+| 08 | Christmas newborn — hậu trường 45s (clip dài) | Bản 2 — gửi trong chat | (không voice) | 45s từ IMG_1453: hook mở bằng cận bé cười "she smiled in her sleep 🥹", chỉ cảnh chủ kênh (áo xám), bỏ người áo sọc, gom 9 đoạn bé cười → 7 ảnh final (projects/08-christmas-newborn-bts) |
 | P1–P3 | Post Instagram Christmas newborn (4:5) | Gửi trong chat | — | P1 carousel 5 ảnh "baby's first Christmas"; P2 carousel 2 ảnh twinkle; P3 ảnh đơn "bonnet or flower crown?" (chỉ set đỏ) (projects/07-posts-christmas-newborn) |
 
 ## Nhật ký việc
@@ -31,3 +31,4 @@
 | 12/12/2026 | dung-video | Christmas newborn: Video 05 (BTS → final, 25s), Video 06 (twinkle or no twinkle, 12s), 3 bài post 4:5 |
 | 12/12/2026 | dung-video | Bỏ set gấu hồng khỏi nội dung Noel: Video 05 bản 2 (20s, chỉ set đỏ), Post 3 đổi thành "bonnet or flower crown?" |
 | 12/12/2026 | dung-video | Video 08: BTS 45s từ clip dài 17:44 (chỉ đoạn 0–213s tải được do Drive giới hạn quota), set đỏ, zoom mặt bé, chữ mở đầu + kết, nhạc hộp nhạc 90 bpm, -13.3 LUFS |
+| 12/12/2026 | dung-video | Video 08 bản 2: bỏ cảnh giường trống dài, hook cận bé cười, chỉ cảnh chủ kênh áo xám, gom hết đoạn bé cười, -13.3 LUFS |
