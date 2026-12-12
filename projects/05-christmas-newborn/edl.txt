@@ -1,13 +1,13 @@
 # n source start dur [zoom cx cy] — dòng bắt đầu bằng P = ảnh: P n photo dur rot
+# bản 2: CHỈ set đỏ Noel (set gấu hồng IMG_1458–1464, ảnh 3513 KHÔNG phải set Noel — chủ kênh nhắc 12/12)
 01 IMG_1454.MOV  0.5   3.0  1.25 0.5 0.0  # set đỏ Noel; phóng + lấy phần trên để mặt bé nằm dưới chữ
-02 IMG_1455.MOV  0.2   2.0               # tay chỉnh dáng bé
-P  03 3389tw     1.5   -2                # ảnh final set đỏ
-04 IMG_1458.MOV  2.5   2.5               # dựng set hồng, giường + gấu bông
-05 IMG_1461.MOV  2.0   3.0               # bé ngủ, vòng hoa hồng
-06 IMG_1462.MOV  3.5   3.0               # bé đội vương miện
-07 IMG_1463.MOV  6.0   3.0               # bé trên giường hồng với gấu
-P  08 3513a      1.5   2                 # ảnh final set hồng
-P  09 3392tw     1.0   -1.5
-P  10 3400       1.0   2
-P  11 3410       1.0   -2
-P  12 3418b      2.5   1.5               # kết
+02 IMG_1454.MOV  3.0   3.0  1.25 0.5 0.0  # máy tiến gần bé (đẩy bé xuống dưới chữ)
+03 IMG_1455.MOV  0.2   2.0               # tay chỉnh dáng bé
+04 IMG_1454.MOV  5.0   2.5  1.25 0.5 0.0  # gần mặt bé
+P  05 3410       1.5   -2                # ảnh final
+P  06 3389tw     1.0   2
+P  07 3392tw     1.0   -1.5
+P  08 3400       1.0   2
+P  09 3402       1.0   -2
+P  10 3413       1.0   1.5
+P  11 3418b      3.0   -1.5              # kết

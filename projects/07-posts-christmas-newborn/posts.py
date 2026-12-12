@@ -38,13 +38,17 @@ for k, (n, lab) in enumerate([("3392", "classic"), ("3392tw", "+ twinkle ✨")],
         f'<div class="caps">swipe &rarr; &middot; {k}/2</div></div>'
         f'<div class="t" style="bottom:70px"><span class="pill">{lab}</span></div>')
 
-# Post 3 — 1 bài đơn "one session, two looks": set hồng (trên) + set đỏ (dưới)
+# Post 3 — 1 bài đơn "one set, two looks": mũ len (3389tw) | vòng hoa (3410) — CHỈ set đỏ Noel
+# (set gấu hồng / ảnh 3513 không phải set Noel — chủ kênh nhắc 12/12)
 pages["post3_1"] = (
-    f'<div style="position:absolute;left:0;top:0;width:1080px;height:675px;overflow:hidden">{img("3513a", "50% 55%")}</div>'
-    f'<div style="position:absolute;left:0;top:675px;width:1080px;height:675px;overflow:hidden">{img("3413", "50% 28%")}</div>'
-    '<div style="position:absolute;left:0;right:0;top:575px;height:200px;background:linear-gradient(transparent,rgba(40,10,14,.55) 40%,rgba(40,10,14,.55) 60%,transparent)"></div>'
-    '<div class="t" style="top:610px"><div class="ttl" style="font-size:72px">one session, two looks</div>'
-    '<div class="caps" style="font-size:24px">soft pink &middot; christmas red</div></div>')
+    f'<div style="position:absolute;left:0;top:0;width:536px;height:1350px;overflow:hidden">{img("3389tw", "50% 35%")}</div>'
+    f'<div style="position:absolute;left:544px;top:0;width:536px;height:1350px;overflow:hidden">{img("3410", "45% 35%")}</div>'
+    '<div style="position:absolute;left:536px;top:0;width:8px;height:1350px;background:#fff"></div>'
+    '<div class="shade" style="top:0;height:380px;background:linear-gradient(rgba(30,5,8,.65),transparent)"></div>'
+    '<div class="t" style="top:70px"><div class="ttl" style="font-size:78px">bonnet or flower crown?</div>'
+    '<div class="caps" style="font-size:24px">one christmas set &middot; two looks</div></div>'
+    '<div class="t" style="bottom:70px;left:0;right:544px"><span class="pill" style="font-size:28px">bonnet</span></div>'
+    '<div class="t" style="bottom:70px;left:544px;right:0"><span class="pill" style="font-size:28px">crown</span></div>')
 
 for name, body in pages.items():
     open(f"{OUT}/{name}.html", "w").write(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}</body></html>')

@@ -52,3 +52,6 @@ highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS. Chưa có n
 - Mở đầu & kết: căn giữa, có chữ in hoa giãn cách + gạch mảnh. Trên nền trắng (ảnh thành phẩm) dùng chữ đậm `.ink`.
 ## Cảnh có bé
 - Mặt bé phải rõ: nguồn 4K → phóng 2–2.8× quanh mặt bé (mặt ở y≈1000–1100, chữ ở trên).
+
+## Kiểm tra set trước khi gộp (chủ kênh nhắc 12/12/2026)
+- Clip/ảnh cùng một bé chưa chắc cùng một set/chủ đề. Set gấu bông hồng (IMG_1458–1464, ảnh 193A3513) KHÔNG phải set Noel. Nội dung theo mùa chỉ dùng đúng set đó; chưa chắc thì hỏi chủ kênh.

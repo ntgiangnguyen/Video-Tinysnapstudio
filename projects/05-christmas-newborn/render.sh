@@ -1,11 +1,11 @@
 #!/bin/bash
-# Video 05 — Christmas newborn: hậu trường → ảnh final. 25s, 9:16. usage: bash projects/05-christmas-newborn/render.sh
+# Video 05 — Christmas newborn: hậu trường → ảnh final. 20s, 9:16 (chỉ set đỏ Noel). usage: bash projects/05-christmas-newborn/render.sh
 set -e
 ROOT=$(cd "$(dirname "$0")/../.." && pwd)
 P=$ROOT/projects/05-christmas-newborn
 W=$ROOT/work/05-christmas-newborn
 SND="$ROOT/tai-nguyen/My Video Editing/assets/sounds/Sounds"
-DUR=25
+DUR=20
 mkdir -p "$W/seg" "$W/frames"; rm -f "$W"/seg/*.mp4
 
 # 1) cảnh quay + ảnh theo thứ tự trong edl
@@ -37,7 +37,7 @@ python3 "$ROOT/pipeline/music.py" "$W/music.wav" $DUR 120 7 xmas
 d() { echo "adelay=$1|$1"; }
 ffmpeg -v error -y -i "$W/music.wav" -i "$SND/Clicks/01-soft-ui-click.wav" -i "$SND/Chimes/31-gentle-success.wav" \
   -filter_complex "[0]volume=0.8[m];[1]asplit=6[c1][c2][c3][c4][c5][c6];\
-[c1]$(d 5000),volume=0.8[b1];[c2]$(d 18000),volume=0.8[b2];[c3]$(d 19500),volume=0.8[b3];[c4]$(d 20500),volume=0.8[b4];[c5]$(d 21500),volume=0.8[b5];[c6]$(d 22500),volume=0.8[b6];[2]$(d 22550),volume=0.5[e];\
+[c1]$(d 10500),volume=0.8[b1];[c2]$(d 12000),volume=0.8[b2];[c3]$(d 13000),volume=0.8[b3];[c4]$(d 14000),volume=0.8[b4];[c5]$(d 15000),volume=0.8[b5];[c6]$(d 17000),volume=0.8[b6];[2]$(d 17050),volume=0.5[e];\
 [m][b1][b2][b3][b4][b5][b6][e]amix=inputs=8:normalize=0,loudnorm=I=-14:TP=-2:LRA=11,aresample=48000,alimiter=limit=0.5:level=false,volume=0.8dB,atrim=0:$DUR[out]" \
   -map "[out]" "$W/mix.wav"
 
