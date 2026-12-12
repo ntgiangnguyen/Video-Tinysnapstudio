@@ -18,13 +18,12 @@ def pill(t0, t1, text):
     E.append(el(t0, t1, 0, 1290, f'<span style="{PILL}">{text}</span>', cls="soft c", w=1080))
 
 
-top(-1, 9.3, "twinkle or no twinkle?", "christmas newborn &middot; the edit")
-pill(-1, 2.35, "classic")
-pill(3.0, 4.75, "+ twinkle ✨")
-pill(5.25, 6.75, "classic")
-pill(7.4, 9.3, "+ twinkle ✨")
-E.append(el(9.4, 12.5, 0, 340, '<div class="ttl" style="font-size:76px;margin:0">which one is yours?</div>'
-            '<div class="caps" style="font-size:28px;margin-top:8px">comment ✨ or 🤍</div>', cls="soft c", w=1080))
-E.append(el(9.8, 12.5, 0, 1290, f'<span style="{PILL}">Tiny Snap Studio</span>', cls="soft c", w=1080))
+# Bản 2: 4 ảnh, chữ ngắn
+top(-1, 8.4, "twinkle or not?")
+pill(-1, 3.3, "classic")
+pill(3.65, 5.5, "classic")
+pill(6.1, 8.4, "+ twinkle ✨")
+E.append(el(8.8, 12.5, 0, 340, '<div class="ttl" style="font-size:76px;margin:0">✨ or 🤍 ?</div>', cls="soft c", w=1080))
+E.append(el(9.2, 12.5, 0, 1290, f'<span style="{PILL}">Tiny Snap Studio</span>', cls="soft c", w=1080))
 
 build(E, [], os.path.join(sys.argv[1], "overlay.html"))
