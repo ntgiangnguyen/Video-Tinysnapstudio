@@ -41,3 +41,8 @@ highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS. Chưa có n
 ## Video khuyến mãi / last call (Video 03, 06/12/2026)
 - Hook 0–3,5s là thẻ đỏ "LAST CALL" + ưu đãi + **ngày cụ thể**; nhãn vàng nhắc ngày giữ suốt giữa video; 3,5s cuối là CTA lớn (DM "<từ khoá>") kèm ngày.
 - Chỉ ghi thông tin chủ kênh đã đưa (ngày, từ khoá DM) — không tự bịa giá, số suất còn lại.
+
+## Vùng an toàn Instagram (chủ kênh góp ý 12/12/2026, Video 01 bản 4)
+- Chữ đặt trong y ≈ 330–1400, x 60–920 (tránh cột nút bên phải và mép trên/dưới bị che khi đăng Reels). Nhãn bước y≈380, ghi chú y≈560, thẻ cuối y≈380 nếu phía dưới có mặt bé.
+## Riêng tư khách hàng
+- Video hậu trường: tập trung vào bé + đội chụp, không lấy mặt ba mẹ/người nhà (cảnh nào dính thì bỏ hoặc crop, kiểm tra contact sheet trước khi giao).

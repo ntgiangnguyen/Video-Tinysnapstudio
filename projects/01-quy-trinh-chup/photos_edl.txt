@@ -1,5 +1,5 @@
-# n photo out_dur rot  — ảnh thành phẩm cuối video (24–30s)
+# n photo out_dur rot — ảnh thành phẩm cuối video (24–30s), chỉ ảnh có bé (bỏ ảnh gia đình)
 09 193A6989 1.5 -3
 10 193A7290 1.5 2
 11 193A7395 1.0 -2
-12 193A7110 2.0 1.5
+12 193A7403 2.0 1.5

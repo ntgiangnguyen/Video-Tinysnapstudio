@@ -1,9 +1,10 @@
-# Bản 3: mỗi cảnh ~3s, tốc độ thật, tổng 30s (nhạc 120 bpm, 3s = 6 phách). n source start src_dur out_dur mode
-01 IMG_0684.MOV  19.0  3.0 3.0 normal
-02 IMG_0687.MOV  9.5   3.0 3.0 normal
-03 IMG_0689.MOV  33.0  3.0 3.0 normal
-04 IMG_0691.MOV  50.5  3.0 3.0 normal
-05 IMG_0692.MOV  0.0   3.0 3.0 normal
-06 IMG_0692.MOV  20.0  3.0 3.0 normal
-07 IMG_0695.MOV  0.0   3.0 3.0 normal
-08 IMG_0695.MOV  22.0  3.0 3.0 normal
+# Bản 4 (12/12): KHÔNG mặt ba mẹ — chỉ bé + hậu trường. Mỗi cảnh 3s tốc độ thật, tổng 30s (120 bpm).
+# n source start dur [zoom cx cy]  — zoom>1: phóng quanh điểm (cx, cy) tính theo tỉ lệ khung
+01 IMG_0684.MOV  19.0   3.0               # phông trống, trợ lý dán băng keo
+02 IMG_0687.MOV  9.5    3.0               # kết bóng
+03 IMG_0689.MOV  33.0   3.0               # rải đèn
+04 IMG_0691.MOV  50.5   3.0               # thợ chụp đo sáng (thấy lưng)
+05 IMG_0692.MOV  21.0   3.0  1.4 0.35 0.75  # bé cười một mình, bong bóng
+06 IMG_0692.MOV  104.0  3.0               # thợ chụp cúi chụp bé, thấy màn hình máy
+07 IMG_0692.MOV  142.0  3.0  1.4 0.20 0.85  # thợ chụp ngồi chỉnh dáng bé
+08 IMG_0692.MOV  57.0   3.0  1.8 0.00 0.95  # cận bé cười một mình (cảnh đập bánh 0695 luôn dính ba mẹ → bỏ)
