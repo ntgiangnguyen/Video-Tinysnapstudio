@@ -66,7 +66,9 @@ def build(E, caps, out_html):
     fonts = "".join(_ff(n, f"{fam}-{sub}-{w}-{st}.woff2", w, st)
                     for n, fam, w, st in [("Fraunces", "fraunces", 800, "normal"), ("Fraunces", "fraunces", 700, "normal"),
                                           ("Fraunces", "fraunces", 600, "italic"), ("Dancing", "dancing-script", 600, "normal"),
-                                          ("Hand", "patrick-hand", 400, "normal"), ("Mono", "ibm-plex-mono", 500, "normal")]
+                                          ("Hand", "patrick-hand", 400, "normal"), ("Mono", "ibm-plex-mono", 500, "normal"),
+                                          ("Playfair", "playfair-display", 400, "italic"), ("Playfair", "playfair-display", 500, "italic"),
+                                          ("Mont", "montserrat", 400, "normal"), ("Mont", "montserrat", 500, "normal")]
                     for sub in ("vietnamese", "latin"))
     css = fonts + """
     html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden}
@@ -113,6 +115,18 @@ def build(E, caps, out_html):
     .hl::before{content:"";position:absolute;left:-6px;right:-6px;bottom:4%;height:46%;background:rgba(248,214,72,.85);z-index:-1;
       transform-origin:0 50%;transform:scaleX(var(--s,0))}
     .rv{opacity:0}
+    /* kiểu chữ thanh lịch (video mẫu Turning One): số nhỏ + gạch, tiêu đề Playfair nghiêng, phụ đề Montserrat, emoji */
+    .el.soft{color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.35),0 0 24px rgba(0,0,0,.25)}
+    .soft .no{font-family:Mont;font-weight:400;font-size:36px;letter-spacing:1px;display:flex;align-items:center;gap:18px}
+    .soft .no::after{content:"";width:76px;height:2px;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.3)}
+    .soft .ttl{font-family:Playfair;font-style:italic;font-weight:400;font-size:96px;line-height:1.08;margin-top:26px;white-space:nowrap}
+    .soft .sub{font-family:Mont;font-weight:500;font-size:34px;margin-top:6px}
+    .soft .caps{font-family:Mont;font-weight:500;font-size:34px;letter-spacing:7px;text-transform:uppercase}
+    .soft .rule{width:260px;height:2px;background:#fff;margin:30px auto 26px}
+    .soft .emo{font-family:"Noto Color Emoji";font-size:42px;margin-top:14px;text-shadow:none;letter-spacing:10px}
+    .soft.c{text-align:center}
+    .el.soft.ink{color:#33403a;text-shadow:0 1px 10px rgba(255,255,255,.9)}   /* chữ đậm cho nền trắng (ảnh thành phẩm) */
+    .soft.ink .no::after,.soft.ink .rule{background:#33403a;box-shadow:none}
     #cap{position:absolute;left:70px;top:1240px;font-family:Fraunces;font-style:italic;font-weight:600;font-size:58px;color:#fffaf0;
       text-shadow:0 2px 3px rgba(0,0,0,.55),0 0 18px rgba(0,0,0,.45);white-space:nowrap}
     """
@@ -127,6 +141,12 @@ def build(E, caps, out_html):
       for(const e of els){
         const t0=+e.dataset.t0,t1=+e.dataset.t1;
         if(t<t0-0.01||t>t1+0.01){e.style.opacity=0;continue}
+        if(e.classList.contains('soft')){
+          const a=cl((t-t0)/0.6), b=cl((t1-t)/0.35);
+          e.style.opacity=Math.min(ease(a),b);
+          e.style.transform=`translateY(${(1-ease(a))*14}px)`;
+          for(const r of e.querySelectorAll('.rv')){const p=cl((t-(+r.dataset.t))/0.5);r.style.opacity=ease(p);r.style.transform=`translateY(${(1-ease(p))*10}px)`}
+          continue}
         const a=cl((t-t0)/0.32), b=cl((t1-t)/0.22);
         const sc=(a<1?0.82+0.18*back(a):1)*(b<1?0.94+0.06*b:1);
         const wob=Math.sin((t-t0)*1.6)*0.6;

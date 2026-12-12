@@ -3,7 +3,7 @@
 ## Trạng thái video
 | Video | Chủ đề | Trạng thái | Script | Ghi chú |
 |---|---|---|---|---|
-| 01 | A–Z of a kids photoshoot (vlog 20s) | Bản 4 — gửi trong chat | (không voice) | 30s, chỉ bé + hậu trường (không mặt ba mẹ), chữ trong vùng an toàn Instagram, 8 cảnh + 4 ảnh thành phẩm |
+| 01 | A–Z of a kids photoshoot (vlog 20s) | Bản 5 — gửi trong chat | (không voice) | 30s, cận mặt bé (phóng 2.2–2.8×), chữ kiểu video mẫu Turning One, không mặt ba mẹ, trong vùng an toàn Instagram |
 | 02 | Guess the final shot (định dạng viral A: set trống → bé → ảnh) | Bản 1 — gửi trong chat | (không voice) | 14s: hook 1,5s, 6 cảnh dựng set × 1s, bé cười 2,5s, flash → 2 ảnh thành phẩm |
 | 03 | Christmas mini session — LAST CALL | Bản 3 — gửi trong chat | (không voice) | 20s, 7 cảnh từ IMG_1215–1219; màu ấm như bản 1 (chủ kênh bỏ màu theo mẫu); last call ngày cuối thứ Bảy 12/12, CTA DM "Christmas" |
 | 04 | 2 set Noel: bé + LAST CALL, rồi tour set sofa (ghép) | Bản 2 — gửi trong chat | (không voice) | 42,5s: Video 03 bản 3 (20s) trước, tour set sofa trắng chủ kênh gửi (22,5s, đã xoá chữ POV in sẵn) sau; nhạc liền mạch có chuông Noel |
@@ -16,6 +16,7 @@
 | 01/12/2026 | dung-video | Video 01 bản 2: jump cut tốc độ thật (37 đoạn), thêm IMG_0692 + 6 ảnh thành phẩm, -14.7 LUFS |
 | 01/12/2026 | dung-video | Video 01 bản 3: 30s, mỗi cảnh 3s tốc độ thật, 4 ảnh thành phẩm cuối |
 | 12/12/2026 | dung-video | Video 01 bản 4: bỏ mọi cảnh có mặt ba mẹ (thay bằng 2 cảnh thợ chụp + cận bé), chữ hạ vào vùng an toàn Instagram (y 380–1400), -15.6 LUFS |
+| 12/12/2026 | dung-video | Video 01 bản 5: phóng cận mặt bé ở 4 cảnh, đổi chữ sang kiểu Playfair nghiêng + Montserrat + emoji theo video mẫu Turning One |
 | 03/12/2026 | dung-video | Video 02 bản 1: "Guess the final shot" 14s theo nghiên cứu viral (reveal, thấy thợ chụp, 8–20s, 1 dòng hook), -15.4 LUFS |
 | 06/12/2026 | dung-video | Video 03 bản 1: Christmas mini session 20s, 7 cảnh × 2–3,5s tốc độ thật, thẻ hook đỏ, -15.4 LUFS |
 | 06/12/2026 | dung-video | Video 03 bản 2: chỉnh màu khớp video mẫu (LUT match_grade), đổi thành LAST CALL — ngày cuối Sat Dec 12, DM "Christmas", -15.5 LUFS |

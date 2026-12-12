@@ -1,5 +1,5 @@
 #!/bin/bash
-# Video 01 bản 4 — A–Z một buổi chụp (chỉ bé + hậu trường, không mặt ba mẹ). 30s, 9:16.
+# Video 01 bản 5 — A–Z một buổi chụp (chỉ bé + hậu trường, không mặt ba mẹ, cận mặt bé). 30s, 9:16.
 # usage: bash projects/01-quy-trinh-chup/render.sh
 set -e
 ROOT=$(cd "$(dirname "$0")/../.." && pwd)
@@ -43,7 +43,7 @@ python3 "$ROOT/pipeline/music.py" "$W/music.wav" $DUR 120 1
 d() { echo "adelay=$1|$1"; }
 ffmpeg -v error -y -i "$W/music.wav" -i "$SND/Pops/11-bubble-pop.wav" -i "$SND/Clicks/01-soft-ui-click.wav" -i "$SND/Chimes/31-gentle-success.wav" \
   -filter_complex "[0]volume=0.8[m];[1]asplit=6[p1][p2][p3][p4][p5][p6];[2]asplit=4[c1][c2][c3][c4];\
-[p1]$(d 100),volume=0.5[a1];[p2]$(d 3050),volume=0.5[a2];[p3]$(d 6050),volume=0.5[a3];[p4]$(d 9050),volume=0.5[a4];[p5]$(d 12050),volume=0.5[a5];[p6]$(d 21050),volume=0.5[a6];\
+[p1]$(d 100),volume=0.0[a1];[p2]$(d 3050),volume=0.5[a2];[p3]$(d 6050),volume=0.5[a3];[p4]$(d 9050),volume=0.5[a4];[p5]$(d 12050),volume=0.5[a5];[p6]$(d 18050),volume=0.5[a6];\
 [c1]$(d 10000),volume=0.8[b1];[c2]$(d 24000),volume=0.8[b2];[c3]$(d 25500),volume=0.8[b3];[c4]$(d 27000),volume=0.8[b4];[3]$(d 28050),volume=0.5[e];\
 [m][a1][a2][a3][a4][a5][a6][b1][b2][b3][b4][e]amix=inputs=12:normalize=0,loudnorm=I=-14:TP=-2:LRA=11,aresample=48000,alimiter=limit=0.7:level=false,volume=-0.8dB,atrim=0:$DUR[out]" \
   -map "[out]" "$W/mix.wav"

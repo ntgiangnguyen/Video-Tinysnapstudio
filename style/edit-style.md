@@ -46,3 +46,9 @@ highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS. Chưa có n
 - Chữ đặt trong y ≈ 330–1400, x 60–920 (tránh cột nút bên phải và mép trên/dưới bị che khi đăng Reels). Nhãn bước y≈380, ghi chú y≈560, thẻ cuối y≈380 nếu phía dưới có mặt bé.
 ## Riêng tư khách hàng
 - Video hậu trường: tập trung vào bé + đội chụp, không lấy mặt ba mẹ/người nhà (cảnh nào dính thì bỏ hoặc crop, kiểm tra contact sheet trước khi giao).
+
+## Kiểu chữ thanh lịch (chủ kênh chọn 12/12/2026, theo video mẫu "Turning One Birthday Vlog")
+- Dùng class `.soft` trong `pipeline/gfx/lib.py`: số nhỏ "01 ——", tiêu đề Playfair Display nghiêng trắng ~96px, phụ đề Montserrat ~34px, 1–2 emoji; hiện mờ dần, không xoay/nảy, không thẻ giấy.
+- Mở đầu & kết: căn giữa, có chữ in hoa giãn cách + gạch mảnh. Trên nền trắng (ảnh thành phẩm) dùng chữ đậm `.ink`.
+## Cảnh có bé
+- Mặt bé phải rõ: nguồn 4K → phóng 2–2.8× quanh mặt bé (mặt ở y≈1000–1100, chữ ở trên).
