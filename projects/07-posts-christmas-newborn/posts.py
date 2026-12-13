@@ -124,6 +124,13 @@ pages["post5c_1"] = (hero("3418b", "52% 30%", 1.2, 14) + snow(70, 11)
       'text-shadow:0 2px 8px rgba(0,0,0,.5)">&mdash; Tiny Snaps Studio</div>'
     + f'<div style="position:absolute;right:70px;bottom:80px;{SCRIPT};font-size:92px;color:#fff8ef;text-shadow:0 3px 12px rgba(0,0,0,.5)">Merry Christmas!</div>')
 
+
+# Post 6 (13/12) — ghép basic: lưới 2×2, viền trắng mảnh, không chữ (chủ kênh: "ghép basic bình thường")
+g = 10; cw, ch = (1080 - 3 * g) // 2, (1350 - 3 * g) // 2
+pages["post6_1"] = ('<div style="position:absolute;inset:0;background:#fff"></div>'
+    + fr(g, g, cw, ch, "3392tw2", "50% 35%", 1.1) + fr(2 * g + cw, g, cw, ch, "3410", "50% 35%", 1.1)
+    + fr(g, 2 * g + ch, cw, ch, "3400", "45% 35%", 1.15) + fr(2 * g + cw, 2 * g + ch, cw, ch, "3418b", "52% 35%", 1.15))
+
 for name, body in pages.items():
     open(f"{OUT}/{name}.html", "w").write(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}</body></html>')
 js = """const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1350}});
