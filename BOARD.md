@@ -11,7 +11,7 @@
 | 06 | Twinkle or no twinkle? (so sánh chỉnh ảnh) | Bản 4 — gửi trong chat | (không voice) | 16s: 3392 classic → twinkle, 3389 classic → twinkle, rồi 4 ảnh headband cầm quà (3410, 3412, 3413, 3418b, không twinkle), kết "✨ or 🤍 ?" |
 | 08 | Christmas newborn — hậu trường 45s (clip dài) | Bản 3 — gửi trong chat | (không voice) | 45s từ IMG_1453: hook mở bằng cận bé cười "sleepy smiles 🥹 · first Christmas", chỉ cảnh chủ kênh (áo xám), bỏ người áo sọc, gom 9 đoạn bé cười → 7 ảnh final (projects/08-christmas-newborn-bts) |
 | P1–P3 | Post Instagram Christmas newborn (4:5) | Gửi trong chat | — | P1 carousel 5 ảnh "baby's first Christmas"; P2 carousel 2 ảnh twinkle; P3 ảnh đơn "bonnet or flower crown?" (chỉ set đỏ) (projects/07-posts-christmas-newborn) |
-| P7 | Post Instagram Christmas collage (4:5) | Bản 2 — 2 phương án gửi trong chat | — | A: nền kem, 1 ảnh lớn + 2 nhỏ; B: 3 ảnh in viền trắng nghiêng trên nền đỏ mờ — "baby's first Christmas" (projects/07-posts-christmas-newborn, post4a/4b) |
+| P7 | Post Instagram Christmas collage (4:5) | Bản 3 — 3 phương án theo ảnh tham khảo (post5a dải photobooth, 5b bìa tạp chí "Merry", 5c scrapbook) | — | A: nền kem, 1 ảnh lớn + 2 nhỏ; B: 3 ảnh in viền trắng nghiêng trên nền đỏ mờ — "baby's first Christmas" (projects/07-posts-christmas-newborn, post4a/4b) |
 | P4–P6 | Post Instagram 1st birthday (4:5) | Gửi trong chat | — | P4 collage 5 ảnh "turning one"; P5 carousel 3 ảnh "first taste of cake 🎂"; P6 carousel 3 ảnh "wild one 🌿" — chỉ ảnh có bé (projects/09-posts-cake-smash) |
 
 ## Nhật ký việc
@@ -42,3 +42,4 @@
 | 13/12/2026 | dung-video | 3 post 1st birthday: collage "turning one" + 2 carousel (cake smash, wild one) |
 | 13/12/2026 | dung-video | Post collage Christmas "baby's first Christmas" (5 ảnh set đỏ) |
 | 13/12/2026 | dung-video | Post Christmas bản 2 (chủ kênh: lưới 5 ảnh chưa đẹp): 2 phương án A kiểu tạp chí, B ảnh in xếp chồng |
+| 13/12/2026 | dung-video | Post Christmas bản 3 theo ảnh tham khảo của chủ kênh: dải photobooth, bìa tạp chí chữ script, scrapbook + tuyết |
