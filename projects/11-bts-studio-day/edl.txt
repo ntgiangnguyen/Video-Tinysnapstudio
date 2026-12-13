@@ -1,12 +1,18 @@
-# Video 11 — hậu trường 1 ngày ở studio (set gấu hồng + bean bag). 90 bpm: phách 0.667s. Chỉ cảnh chủ kênh (áo xám), bỏ người áo đỏ đô.
+# Video 11 bản 2 — hậu trường 1 ngày ở studio, ~35s. CHỈ chủ kênh (bộ đồ xám) — chủ kênh 13/12: cắt mọi cảnh có người khác.
+# n file start dur [zoom cx cy] [speed]. 90 bpm: phách 0.667s, nhịp 2.667s
 01 IMG_1463.MOV   7.0  2.667  1.3 0.5 0.45        # HOOK: bé ngủ trên giường gấu
-02 IMG_1445.MOV   6.0  2.000  1 0.5 0.5  4        # mở rèm (tua x4)
-03 IMG_1447.MOV   8.0  2.000  1 0.5 0.5  3        # dựng đèn dù
-04 IMG_1448.MOV  91.0  2.000  1 0.5 0.5  4        # trải vải bàn (chỉ chủ kênh)
-05 IMG_1452.MOV  20.0  1.333                       # chuẩn bị đồ cho bé
-06 IMG_1451.MOV 125.0  2.667  1 0.5 0.5  6        # cắm hoa quanh giường gấu (tua x6)
-07 IMG_1458.MOV   2.0  2.000                       # set gấu hoàn chỉnh
-08 IMG_1463.MOV   3.0  2.667                       # bé trên set gấu
-09 IMG_1462.MOV   2.0  2.667  1.4 0.5 0.4         # bean bag + vương miện
-10 IMG_1459.MOV   2.0  2.000  1.2 0.5 0.35        # bean bag váy hồng
-P  11 3513b      3.333  -1.5
+02 IMG_1446.MOV  10.0  2.000  1 0.5 0.5  4        # mở rèm (tua x4)
+03 IMG_1445.MOV   6.0  2.000  1 0.5 0.5  4        # kéo rèm
+04 IMG_1447.MOV   8.0  2.000  1 0.5 0.5  3        # dựng đèn dù
+05 IMG_1448.MOV  91.0  2.667  1 0.5 0.5  4        # trải vải bàn
+06 IMG_1448.MOV 131.0  2.000  1 0.5 0.5  4
+07 IMG_1452.MOV  20.0  1.333  1.4 0.9 0.6         # chuẩn bị đồ cho bé (cắt bỏ mép trái)
+08 IMG_1451.MOV  29.0  2.667  1 0.5 0.5  6        # dựng set gấu (tua x6)
+09 IMG_1451.MOV 137.0  2.667  1 0.5 0.5  6        # cắm hoa
+10 IMG_1451.MOV 341.0  2.667  1 0.5 0.5  8
+11 IMG_1458.MOV   2.0  2.000                       # set gấu hoàn chỉnh
+12 IMG_1463.MOV   3.0  2.667                       # bé trên set gấu
+13 IMG_1464.MOV   6.0  2.000  1.3 0.5 0.45
+14 IMG_1462.MOV   2.0  2.667  1.4 0.5 0.4         # bean bag + vương miện
+15 IMG_1459.MOV   2.0  2.000  1.2 0.5 0.35
+P  16 3513b      3.333  -1.5
