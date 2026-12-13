@@ -36,3 +36,4 @@
 | 12/12/2026 | dung-video | Video 06 bản 2: bỏ ảnh thứ 2 (3392 lấp lánh), còn 4 ảnh, chữ rút gọn, -15.3 LUFS |
 | 12/12/2026 | dung-video | Video 06 bản 3: xếp theo cặp classic → twinkle cho từng tấm, -14.4 LUFS |
 | 12/12/2026 | dung-video | Video 06 bản 4: thêm 4 ảnh final bé đeo headband cầm quà (không twinkle) ở cuối, 16s, -14.4 LUFS |
+| 13/12/2026 | dung-video | Sửa tên xưởng thành "Tiny Snaps Studio": dựng lại Video 01 (cake smash) và Video 06 (twinkle); các video Christmas khác đã đăng nên giữ nguyên |
