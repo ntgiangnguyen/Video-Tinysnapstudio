@@ -14,6 +14,6 @@ E.append(el(-1, 1.45, 0, 300,
 # 1,5–7,5s  câu hỏi nhỏ giữ người xem tới cuối
 E.append(el(1.5, 7.45, 0, 150, '<div style="text-align:center"><span class="label lg">wait for it&hellip;</span></div>', rot=-1.5, w=1080))
 # 12–14s  thương hiệu nhỏ, đặt dưới
-E.append(el(12.2, 14.5, 0, 1700, '<div class="script" style="text-align:center;font-size:60px">Tiny Snap Studio</div>', w=1080))
+E.append(el(12.2, 14.5, 0, 1700, '<div class="script" style="text-align:center;font-size:60px">Tiny Snaps Studio</div>', w=1080))
 
 build(E, [], os.path.join(sys.argv[1], "overlay.html"))

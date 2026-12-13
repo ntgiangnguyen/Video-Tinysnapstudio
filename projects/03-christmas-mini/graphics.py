@@ -26,7 +26,7 @@ E.append(el(16.5, 20.5, 80, 1250,
             '<div class="script" style="color:#fffaf0;text-shadow:none;font-size:60px">to grab a spot</div>'
             '<div class="title" style="font-size:112px;text-shadow:0 3px 0 rgba(0,0,0,.2)">DM &ldquo;Christmas&rdquo;</div>'
             + R(17.1, '<div class="label" style="margin-top:18px">last day &middot; Saturday, Dec 12</div>')
-            + R(17.6, '<div class="script" style="color:#fffaf0;text-shadow:none;font-size:52px;margin-top:12px">Tiny Snap Studio</div>') + '</div>',
+            + R(17.6, '<div class="script" style="color:#fffaf0;text-shadow:none;font-size:52px;margin-top:12px">Tiny Snaps Studio</div>') + '</div>',
             rot=-2, w=920))
 
 build(E, [], os.path.join(sys.argv[1], "overlay.html"))

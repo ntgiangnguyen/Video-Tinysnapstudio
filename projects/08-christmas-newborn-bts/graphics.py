@@ -10,6 +10,6 @@ E = []
 # HOOK (bản 2): mở ngay bằng cận cảnh bé cười, chữ to ở vùng an toàn
 E.append(el(-1, 3.5, 0, 360, '<div class="ttl" style="font-size:120px;margin:0">sleepy smiles 🥹</div>'
             '<div class="caps">first Christmas</div>', cls="soft c", w=1080))
-E.append(el(TF, DUR + 0.5, 0, 330, '<div class="ttl" style="font-size:96px;margin:0">the final photos</div><div class="caps">Tiny Snap Studio</div>'
+E.append(el(TF, DUR + 0.5, 0, 330, '<div class="ttl" style="font-size:96px;margin:0">the final photos</div><div class="caps">Tiny Snaps Studio</div>'
             '<div class="sub" style="margin-top:10px">DM us to book your newborn session 🎄</div>', cls="soft c", w=1080))
 build(E, [], os.path.join(W, "overlay.html"))

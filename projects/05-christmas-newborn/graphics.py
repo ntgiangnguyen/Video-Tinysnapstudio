@@ -23,6 +23,6 @@ chap(3.0, 5.9, 1, "the christmas set", "red wrap, cozy bed &amp; gingerbread", "
 chap(6.0, 7.9, 2, "gentle hands", "every pose, slow &amp; soft", "")
 chap(8.0, 10.4, 3, "sleepy little face", "the sweetest part of the day", "")
 chap(10.5, 16.9, 0, "the final photos", "baby&rsquo;s first Christmas", "✨🎄")
-center(17.0, 20.5, 340, "Tiny Snap Studio", "newborn sessions", "DM us to book your little one", "🤍👶🤍")
+center(17.0, 20.5, 340, "Tiny Snaps Studio", "newborn sessions", "DM us to book your little one", "🤍👶🤍")
 
 build(E, [], os.path.join(sys.argv[1], "overlay.html"))

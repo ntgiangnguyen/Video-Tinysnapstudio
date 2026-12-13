@@ -25,7 +25,7 @@ pages = {}
 # Post 1 — carousel "baby's first Christmas": bìa + 4 ảnh
 pages["post1_1"] = (img("3389tw", "50% 30%") +
     '<div class="shade" style="bottom:0;background:linear-gradient(transparent,rgba(30,5,8,.75))"></div>'
-    '<div class="t" style="bottom:90px"><div class="ttl">baby&rsquo;s first Christmas</div><div class="caps">newborn session &middot; Tiny Snap Studio</div>'
+    '<div class="t" style="bottom:90px"><div class="ttl">baby&rsquo;s first Christmas</div><div class="caps">newborn session &middot; Tiny Snaps Studio</div>'
     '<div class="emo">🎄🤍</div></div>')
 for k, (n, pos) in enumerate([("3400", "50% 35%"), ("3402", "50% 30%"), ("3410", "50% 35%"), ("3418b", "50% 35%")], 2):
     pages[f"post1_{k}"] = img(n, pos)

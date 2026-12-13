@@ -1,4 +1,4 @@
-"""Video 01 (bản 6, 12/12) — A–Z một buổi chụp ở Tiny Snap Studio: chỉ bé + hậu trường, KHÔNG mặt ba mẹ. 33s, 120 bpm.
+"""Video 01 (bản 6, 12/12) — A–Z một buổi chụp ở Tiny Snaps Studio: chỉ bé + hậu trường, KHÔNG mặt ba mẹ. 33s, 120 bpm.
 Kiểu chữ theo video mẫu "Turning One Birthday Vlog" của chủ kênh (class .soft trong lib.py):
   số nhỏ "01 ——", tiêu đề Playfair nghiêng trắng, phụ đề Montserrat, emoji; hiện mờ dần, không xoay/nảy.
 Vị trí trong VÙNG AN TOÀN Instagram Reels: y ~380–720, x từ 80 (tránh cột nút bên phải).
@@ -32,6 +32,6 @@ chap(18.0, 20.9, 5, "all smiles", "bubbles &amp; giggles", "✨🤍")
 chap(21.0, 23.9, 6, "behind the lens", "gentle posing, lots of patience", "📸🤍")
 chap(24.0, 28.9, 0, "the final photos", "wild one &middot; sage set", "🌿🤍")
 chap(29.0, 30.9, 0, "the final photos", "first birthday &middot; cake smash", "🎂🤍", ink=True)
-center(31.0, 33.5, 400, "happy birthday", "Tiny Snap Studio", "book your little one&rsquo;s session", "🤍👣🤍", ink=True)
+center(31.0, 33.5, 400, "happy birthday", "Tiny Snaps Studio", "book your little one&rsquo;s session", "🤍👣🤍", ink=True)
 
 build(E, [], os.path.join(sys.argv[1], "overlay.html"))

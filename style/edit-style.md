@@ -31,7 +31,7 @@ highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS. Chưa có n
 - **Chủ kênh góp ý (01/12): KHÔNG tua nhanh**, mọi cảnh tốc độ thật. **Mỗi cảnh ~3 giây** (6 phách) — cắt 0.5–1s/cảnh là QUÁ NHANH. Video tổng **20–30s**. Chọn khung hình đẹp nhất của từng file quay.
 - Kết video bằng **ảnh thành phẩm** (nếu chủ kênh gửi): mỗi ảnh 1–1.5s, ảnh in viền trắng nghiêng nhẹ trên nền chính ảnh làm mờ (`pipeline/render_photo.sh`), tiếng màn trập mỗi ảnh; ảnh cuối 2s kèm thẻ kết đặt **phía dưới** để không che mặt.
 - Cắt cảnh: `edl.txt` dạng `n source start src_dur out_dur mode`, chạy `pipeline/render_clip.sh`.
-- Chữ tiếng Anh: hook đủ từ 0s, mỗi bước một ngôi sao đánh số + nhãn vàng, thẻ giấy phụ; cảnh cuối thẻ màu sage "see you at Tiny Snap Studio · book your little one's session".
+- Chữ tiếng Anh: hook đủ từ 0s, mỗi bước một ngôi sao đánh số + nhãn vàng, thẻ giấy phụ; cảnh cuối thẻ màu sage "see you at Tiny Snaps Studio · book your little one's session".
 - SFX (bộ Lead With Zoe, chỉ để local trong `tai-nguyen/`): pop khi hiện bước, click lúc chụp thử, chime ở cảnh cuối. Loudnorm −14 LUFS rồi alimiter trước khi mã hoá AAC.
 
 ## Màu (chủ kênh chốt 06/12/2026, Video 03)
@@ -56,3 +56,4 @@ highpass 80Hz → khử ồn → compressor → loudnorm −14 LUFS. Chưa có n
 ## Kiểm tra set trước khi gộp (chủ kênh nhắc 12/12/2026)
 - Clip/ảnh cùng một bé chưa chắc cùng một set/chủ đề. Set gấu bông hồng (IMG_1458–1464, ảnh 193A3513) KHÔNG phải set Noel. Nội dung theo mùa chỉ dùng đúng set đó; chưa chắc thì hỏi chủ kênh.
 - Chữ hook mở đầu: thật ngắn, 2–3 chữ + 1 dòng nhỏ (vd "sleepy smiles 🥹 · first Christmas"). Chủ kênh không thích câu dài (12/12).
+- **Tên xưởng viết đúng: "Tiny Snaps Studio"** (có chữ **s** sau Snap). Hashtag: #tinysnapsstudio. Chủ kênh nhắc 13/12 — mọi chữ trên video, post, caption đều phải dùng đúng tên này (lấy từ `studio.json` → `ten_xuong`).

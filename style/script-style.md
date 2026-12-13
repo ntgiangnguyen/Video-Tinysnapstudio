@@ -23,3 +23,5 @@
 2. **Script ghi âm** — lời để thu voice.
 3. **Caption đăng** — 2–4 câu tóm giá trị + 1 câu hỏi kéo bình luận + 4–6 hashtag.
 Sau đó: độ dài, nguồn rút gọn (link video gốc, đã bỏ gì), gợi ý cảnh quay, **Nguồn** (link nghiên cứu).
+
+- **Tên xưởng: "Tiny Snaps Studio"** (có **s** sau Snap), hashtag #tinysnapsstudio — chủ kênh sửa 13/12. Caption, hook, CTA đều dùng đúng tên này.
