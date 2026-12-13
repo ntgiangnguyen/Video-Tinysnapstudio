@@ -1,4 +1,4 @@
-"""3 bài post Instagram 4:5 (1080×1350) từ ảnh final Christmas newborn.
+"""4 bài post Instagram 4:5 (1080×1350) từ ảnh final Christmas newborn.
 Chạy: python3 posts.py  ->  work/07-posts-christmas-newborn/post<N>_<k>.jpg (chụp HTML bằng Playwright)."""
 import os, glob, json, subprocess
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
@@ -49,6 +49,18 @@ pages["post3_1"] = (
     '<div class="caps" style="font-size:24px">one christmas set &middot; two looks</div></div>'
     '<div class="t" style="bottom:70px;left:0;right:544px"><span class="pill" style="font-size:28px">bonnet</span></div>'
     '<div class="t" style="bottom:70px;left:544px;right:0"><span class="pill" style="font-size:28px">crown</span></div>')
+
+
+# Post 4 (13/12) — COLLAGE 1 ảnh "baby's first Christmas": 5 ảnh set đỏ (bonnet + headband cầm quà), nền đỏ đậm
+def cell(x, y, w, h, name, pos="50% 40%", z=1):
+    return (f'<div style="position:absolute;left:{x}px;top:{y}px;width:{w}px;height:{h}px;overflow:hidden">'
+            + img(name, pos, f"transform:scale({z});transform-origin:{pos}") + '</div>')
+G = 12
+pages["post4_1"] = ('<div class="t" style="top:58px"><div class="ttl" style="font-size:86px">baby&rsquo;s first Christmas</div>'
+    '<div class="caps" style="font-size:24px">newborn session &middot; Tiny Snaps Studio</div></div>'
+    + cell(G, 250, 528, 640, "3392tw2", "50% 35%", 1.15) + cell(540 + G, 250, 528, 640, "3410", "50% 35%", 1.15)
+    + cell(G, 902, 345, 436, "3400", "40% 30%", 1.3) + cell(G + 357, 902, 346, 436, "3402", "50% 30%", 1.2)
+    + cell(G + 715, 902, 345, 436, "3418b", "55% 30%", 1.3))
 
 for name, body in pages.items():
     open(f"{OUT}/{name}.html", "w").write(f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}</body></html>')
