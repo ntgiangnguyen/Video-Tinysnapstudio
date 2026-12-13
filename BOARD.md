@@ -10,6 +10,9 @@
 | 05 | Christmas newborn — hậu trường → ảnh final | Bản 2 — gửi trong chat | (không voice) | 20s, CHỈ set đỏ Noel (IMG_1454–1455) → 7 ảnh final, CTA DM; bỏ set gấu hồng (không phải set Noel) |
 | 06 | Twinkle or no twinkle? (so sánh chỉnh ảnh) | Bản 4 — gửi trong chat | (không voice) | 16s: 3392 classic → twinkle, 3389 classic → twinkle, rồi 4 ảnh headband cầm quà (3410, 3412, 3413, 3418b, không twinkle), kết "✨ or 🤍 ?" |
 | 08 | Christmas newborn — hậu trường 45s (clip dài) | Bản 3 — gửi trong chat | (không voice) | 45s từ IMG_1453: hook mở bằng cận bé cười "sleepy smiles 🥹 · first Christmas", chỉ cảnh chủ kênh (áo xám), bỏ người áo sọc, gom 9 đoạn bé cười → 7 ảnh final (projects/08-christmas-newborn-bts) |
+| 11 | Hậu trường 1 ngày ở studio (set gấu + bean bag) | Bản 1 — gửi trong chat | (không voice) | 25s: hook bé trên giường gấu → mở rèm, dựng đèn, trải vải, cắm hoa (tua nhanh, chỉ chủ kênh) → bé → ảnh final 3513 (projects/11-bts-studio-day) |
+| 12 | Before → after set gấu hồng | Bản 1 — gửi trong chat | (không voice) | 10s: giường gấu trống → quét sang bé ngủ → ảnh final 3513 (projects/12-teddy-before-after) |
+| 13 | Set bean bag | Bản 1 — gửi trong chat | (không voice) | 14s: vương miện + váy hồng vòng hoa trên bean bag, chữ chỉ hook + cuối (projects/13-bean-bag) |
 | P1–P3 | Post Instagram Christmas newborn (4:5) | Gửi trong chat | — | P1 carousel 5 ảnh "baby's first Christmas"; P2 carousel 2 ảnh twinkle; P3 ảnh đơn "bonnet or flower crown?" (chỉ set đỏ) (projects/07-posts-christmas-newborn) |
 | P7 | Post Instagram Christmas collage (4:5) | Bản 4 — ghép basic lưới 2×2 (post6), gửi trong chat | — | A: nền kem, 1 ảnh lớn + 2 nhỏ; B: 3 ảnh in viền trắng nghiêng trên nền đỏ mờ — "baby's first Christmas" (projects/07-posts-christmas-newborn, post4a/4b) |
 | P4–P6 | Post Instagram 1st birthday (4:5) | Gửi trong chat | — | P4 collage 5 ảnh "turning one"; P5 carousel 3 ảnh "first taste of cake 🎂"; P6 carousel 3 ảnh "wild one 🌿" — chỉ ảnh có bé (projects/09-posts-cake-smash) |
@@ -44,3 +47,4 @@
 | 13/12/2026 | dung-video | Post Christmas bản 2 (chủ kênh: lưới 5 ảnh chưa đẹp): 2 phương án A kiểu tạp chí, B ảnh in xếp chồng |
 | 13/12/2026 | dung-video | Post Christmas bản 3 theo ảnh tham khảo của chủ kênh: dải photobooth, bìa tạp chí chữ script, scrapbook + tuyết |
 | 13/12/2026 | dung-video | Post Christmas bản 4: ghép basic lưới 2×2, viền trắng, không chữ |
+| 13/12/2026 | dung-video | Video 11 (BTS studio day 25s), 12 (before/after set gấu 10s), 13 (bean bag 14s) từ thư mục Drive 1InRdAL7…; chữ chỉ hook + cuối; thêm pipeline/render_edl.sh |

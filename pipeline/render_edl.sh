@@ -39,15 +39,16 @@ for ln in open(edl):
     if t and t[0] == "X": X[t[1]] = (t[2], float(t[3]))
 segs = sorted(glob.glob(f"{W}/seg/*.mp4"))
 dur = lambda f: float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",f]))
-ins, fc, cur, total = [], [], "[0:v]", 0.0
+ins, fc, cur, total = [], [], "[s0]", 0.0
 for i, s in enumerate(segs):
     ins += ["-i", s]; d = dur(s); n = os.path.basename(s)[:-4]
+    fc.append(f"[{i}:v]fps=30,settb=AVTB,setpts=PTS-STARTPTS,format=yuv420p,setsar=1[s{i}]")
     if i == 0: total = d; continue
     out = f"[v{i}]"
     if n in X:
-        tr, td = X[n]; fc.append(f"{cur}[{i}:v]xfade=transition={tr}:duration={td}:offset={total-td:.3f}{out}"); total += d - td
+        tr, td = X[n]; fc.append(f"{cur}[s{i}]xfade=transition={tr}:duration={td}:offset={total-td:.3f}{out}"); total += d - td
     else:
-        fc.append(f"{cur}[{i}:v]concat=n=2:v=1:a=0{out}"); total += d
+        fc.append(f"{cur}[s{i}]concat=n=2:v=1:a=0{out}"); total += d
     cur = out
     last_start = total - d
 fc.append(f"{cur}format=yuv420p[o]")
