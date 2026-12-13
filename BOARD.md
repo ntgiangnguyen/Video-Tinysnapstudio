@@ -11,6 +11,7 @@
 | 06 | Twinkle or no twinkle? (so sánh chỉnh ảnh) | Bản 4 — gửi trong chat | (không voice) | 16s: 3392 classic → twinkle, 3389 classic → twinkle, rồi 4 ảnh headband cầm quà (3410, 3412, 3413, 3418b, không twinkle), kết "✨ or 🤍 ?" |
 | 08 | Christmas newborn — hậu trường 45s (clip dài) | Bản 3 — gửi trong chat | (không voice) | 45s từ IMG_1453: hook mở bằng cận bé cười "sleepy smiles 🥹 · first Christmas", chỉ cảnh chủ kênh (áo xám), bỏ người áo sọc, gom 9 đoạn bé cười → 7 ảnh final (projects/08-christmas-newborn-bts) |
 | P1–P3 | Post Instagram Christmas newborn (4:5) | Gửi trong chat | — | P1 carousel 5 ảnh "baby's first Christmas"; P2 carousel 2 ảnh twinkle; P3 ảnh đơn "bonnet or flower crown?" (chỉ set đỏ) (projects/07-posts-christmas-newborn) |
+| P4–P6 | Post Instagram 1st birthday (4:5) | Gửi trong chat | — | P4 collage 5 ảnh "turning one"; P5 carousel 3 ảnh "first taste of cake 🎂"; P6 carousel 3 ảnh "wild one 🌿" — chỉ ảnh có bé (projects/09-posts-cake-smash) |
 
 ## Nhật ký việc
 | Ngày | Agent | Việc |
@@ -37,3 +38,4 @@
 | 12/12/2026 | dung-video | Video 06 bản 3: xếp theo cặp classic → twinkle cho từng tấm, -14.4 LUFS |
 | 12/12/2026 | dung-video | Video 06 bản 4: thêm 4 ảnh final bé đeo headband cầm quà (không twinkle) ở cuối, 16s, -14.4 LUFS |
 | 13/12/2026 | dung-video | Sửa tên xưởng thành "Tiny Snaps Studio": dựng lại Video 01 (cake smash) và Video 06 (twinkle); các video Christmas khác đã đăng nên giữ nguyên |
+| 13/12/2026 | dung-video | 3 post 1st birthday: collage "turning one" + 2 carousel (cake smash, wild one) |
