@@ -29,3 +29,6 @@ Sau đó: độ dài, nguồn rút gọn (link video gốc, đã bỏ gì), gợ
   `a little peek behind the scenes 🧸`
   `#orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer #huntingtonbeachirvinephotographer #socalmoms`
   → Lần sau đề xuất caption theo mẫu này (1 dòng + bộ hashtag địa phương), không viết dài.
+
+## Câu hook / chữ trên video chủ kênh lưu để dùng
+- (14/12, từ một reel tham khảo) **"money can't buy happiness but it can buy newborn photos so… close enough"**: chữ serif to, mỗi dòng 1–2 từ, xếp dọc giữa khung, đặt trên cảnh bé ngủ cạnh gấu bông. Caption đi kèm rất ngắn ("Enough said ❤").
