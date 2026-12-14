@@ -25,3 +25,7 @@
 Sau đó: độ dài, nguồn rút gọn (link video gốc, đã bỏ gì), gợi ý cảnh quay, **Nguồn** (link nghiên cứu).
 
 - **Tên xưởng: "Tiny Snaps Studio"** (có **s** sau Snap), hashtag #tinysnapsstudio — chủ kênh sửa 13/12. Caption, hook, CTA đều dùng đúng tên này.
+- **Caption kiểu chủ kênh (14/12, video BTS):** rất ngắn — 1 dòng + 1 emoji, không đoạn văn dài, không cần câu CTA. Hashtag theo khu vực Orange County, ví dụ chủ kênh dùng:
+  `a little peek behind the scenes 🧸`
+  `#orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer #huntingtonbeachirvinephotographer #socalmoms`
+  → Lần sau đề xuất caption theo mẫu này (1 dòng + bộ hashtag địa phương), không viết dài.
