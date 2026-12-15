@@ -32,3 +32,47 @@ Sau đó: độ dài, nguồn rút gọn (link video gốc, đã bỏ gì), gợ
 
 ## Câu hook / chữ trên video chủ kênh lưu để dùng
 - (14/12, từ một reel tham khảo) **"money can't buy happiness but it can buy newborn photos so… close enough"**: chữ serif to, mỗi dòng 1–2 từ, xếp dọc giữa khung, đặt trên cảnh bé ngủ cạnh gấu bông. Caption đi kèm rất ngắn ("Enough said ❤").
+
+## Caption / chữ mẫu để dành (chủ kênh lưu 15/12)
+
+### "Your time vs my time": công sức đằng sau 1 buổi chụp
+Nguồn ý tưởng: một reel tham khảo chủ kênh gửi. Chữ trên video là một danh sách thời gian từng việc, kết bằng "YOUR TIME vs MY TIME", đặt trên cảnh bé ngủ trong studio. Chủ kênh: "rất đúng", dùng làm caption sau này, **đổi cách nói và nội dung một chút**. Số giờ phải để chủ kênh **[xác nhận]** trước khi đăng.
+
+**Chữ trên video (bản Tiny Snaps Studio):**
+```
+what really goes into one newborn session?
+
+30–45 min · inquiries + answering your questions
+30–60 min · booking, contract + session details
+1 hour · planning your baby's sets + colors
+1–2 hours · styling, warming the studio + setting up
+2–3 hours · your newborn session (feeding & cuddle breaks included)
+1 hour · cleaning, sanitizing + laundry
+15–30 min · importing + backing up your photos
+1 hour · choosing the very best images
+5–8 hours · gentle editing, one photo at a time
+30–45 min · delivering your gallery
+15 min · checking in after your session
+
+you see: 2–3 hours
+we see: 13–19 hours 🤍
+```
+[xác nhận] từng mốc thời gian (đặc biệt thời gian buổi chụp newborn, chỉnh ảnh, có buổi xem ảnh hay không).
+
+**Caption (viết lại):**
+```
+You see 2–3 hours. We see 13–19 hours 🤍
+
+Before your little one ever arrives, there's so much happening behind the scenes: answering messages, planning every set, washing and steaming each wrap, warming the studio and getting every tiny detail ready.
+
+And after your session, the work keeps going: backing up your images, choosing the sweetest moments, editing each photo with care and delivering a gallery you'll treasure forever.
+
+When you book a newborn session, you're not just paying for an hour or two with a camera. You're investing in experience, safe posing, a fully prepared studio and photos of a moment that only happens once.
+
+We truly love what we do, and we want every family to feel that care from start to finish.
+
+So next time you see the price of a newborn session, remember… you're only seeing a small part of the love that goes into it 🤍
+
+#orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer #huntingtonbeachirvinephotographer #socalmoms
+```
+Không ghi giá. Dùng "we" (studio) thay "I" nếu chủ kênh muốn giọng xưởng; đổi lại "I" nếu muốn giọng cá nhân.
