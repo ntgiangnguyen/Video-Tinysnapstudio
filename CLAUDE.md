@@ -47,7 +47,7 @@ Mỗi khi một bước xong, cập nhật:
 - Video final: dài đúng bằng voice, 1080×1920, 30fps.
 - Không đưa tên model AI vào commit, file hay video.
 - File media không commit — để trong `work/` (đã gitignore).
-- Style: `style/script-style.md`, `style/edit-style.md`. Chủ kênh góp ý gì thì ghi luôn vào file style để lần sau tự làm đúng.
+- Style: `style/script-style.md`, `style/edit-style.md`, ý tưởng caption: `style/caption-ideas.md`. Chủ kênh góp ý gì thì ghi luôn vào file style để lần sau tự làm đúng.
 
 ## Môi trường
 - Chạy `bash setup.sh` đầu mỗi phiên.
