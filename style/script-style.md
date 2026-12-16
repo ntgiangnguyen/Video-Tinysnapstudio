@@ -76,3 +76,35 @@ So next time you see the price of a newborn session, remember… you're only see
 #orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer #huntingtonbeachirvinephotographer #socalmoms
 ```
 Không ghi giá. Dùng "we" (studio) thay "I" nếu chủ kênh muốn giọng xưởng; đổi lại "I" nếu muốn giọng cá nhân.
+
+### "I'm a photographer… but I'm also a…": nhiều vai trong một buổi chụp (lưu 16/12)
+Nguồn ý tưởng: một reel tham khảo chủ kênh gửi. Câu lớn "I'M A PHOTOGRAPHER / but I'm also a" ở giữa khung, xung quanh hiện dần nhiều chữ chức danh (serif, trắng, to nhỏ khác nhau), đặt trên cảnh hậu trường chủ kênh đang làm việc. Đã đổi sang bối cảnh newborn.
+
+**Chữ trên video (bản Tiny Snaps Studio):**
+```
+I'M A NEWBORN PHOTOGRAPHER
+but I'm also a…
+
+baby whisperer · swaddle expert · white noise DJ
+sleep consultant · baby burper · diaper changer
+laundry technician · prop stylist · florist
+set designer · room heater · lighting tech
+mom's cheerleader · snack provider · tutor
+safety spotter · memory keeper · editor
+```
+Gợi ý dựng: dùng cảnh hậu trường **chỉ có chủ kênh (đồ xám)**, chữ chức danh hiện lần lượt theo nhịp nhạc, chữ to "I'M A NEWBORN PHOTOGRAPHER" nằm giữa vùng an toàn (y ≈ 330–1400).
+
+**Caption (viết lại):**
+```
+I'm a newborn photographer… but during your session, I'm also your baby's swaddle expert, sleep whisperer, white noise DJ, wrap stylist and sometimes your personal cheerleader too 😄
+
+There are so many little things happening behind the camera to keep your baby safe, warm and comfy, and to make the whole experience feel calm and easy for you.
+
+You don't need to know how to settle your baby, what to bring or how anything works.
+
+That's what we're here for 🤍
+
+Our goal is for you to leave with beautiful photos of these tiny days, and to feel like the whole session was so much easier than you expected.
+
+#orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer #huntingtonbeachirvinephotographer #socalmoms
+```
