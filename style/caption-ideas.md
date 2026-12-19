@@ -125,3 +125,37 @@ Our goal is for you to leave with beautiful photos of these tiny days, and to fe
 
 #orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer #huntingtonbeachirvinephotographer #socalmoms
 ```
+
+### "Is flash safe for newborns?": trả lời câu hỏi hay gặp (lưu 19/12)
+Nguồn ý tưởng: reel của một thợ chụp newborn chủ kênh gửi. Mới lưu được caption; **chữ trên video chưa có**, chờ chủ kênh gửi ảnh chụp màn hình. Bố cục caption: câu hỏi khách hay hỏi → trả lời ngắn "yes, it's safe" → 2 lý do có nghiên cứu → cách studio dùng đèn → trấn an → kêu gọi lưu/gửi bài.
+
+**Chữ trên video (gợi ý, chờ bản gốc):**
+```
+"is the flash safe for my newborn?"
+short answer: yes 🤍
+```
+Cảnh gợi ý: chủ kênh (đồ xám) chỉnh đèn và dù tản sáng, sau đó là cảnh bé ngủ yên khi đèn nháy.
+
+**Caption (viết lại):**
+```
+"Is the flash safe for my newborn?" 🤍
+
+This is one of the questions parents ask us most, and it's a great one! Big studio lights can look a little scary.
+
+The short answer: yes, it's completely safe.
+
+✨ A studio flash is faster than a blink. It's over before your baby's eyes can even react.
+✨ Pediatric eye specialists have found no evidence that studio flash harms a baby's eyes. [kiểm tra nguồn]
+
+In our studio, we soften the light with large umbrellas and diffusers, so it feels like gentle window light, and it's never pointed straight at your baby. [xác nhận]
+
+Most babies sleep right through it, and you get soft, dreamy photos to keep forever.
+
+Your little one is in safe, gentle hands 🤍
+
+Save this if you've ever wondered, or send it to a friend planning a newborn session.
+
+#orangecountynewbornphotographer #ocnewbornphotographer #irvinenewbornphotographer #huntingtonbeachirvinephotographer #socalmoms
+```
+- **[kiểm tra nguồn]:** bài gốc dẫn ý kiến của một bác sĩ nhãn khoa nhi (Dr. Alex Levin). Theo quy tắc xưởng, trước khi đăng phải tìm được nguồn kiểm tra được. Nếu không tìm được thì bỏ dòng này, chỉ giữ lý do "faster than a blink".
+- **[xác nhận]:** cách studio dùng đèn (dù, tản sáng, không chiếu thẳng) cần chủ kênh xác nhận đúng với studio mình.
