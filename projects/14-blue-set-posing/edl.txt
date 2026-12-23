@@ -1,0 +1,15 @@
+# Video 14 — set xanh: tạo dáng (chỉ tay chủ kênh) → bé → ảnh final. 90 bpm.
+01 IMG_2151.MOV  10.0  2.667  1 .5 .5 2       # HOOK: tay chỉnh mũ gấu (không lộ mặt người)
+02 IMG_2151.MOV  20.5  2.000  1 .5 .5 2       # chỉnh tay bé
+03 IMG_2151.MOV  25.5  2.000  1 .5 .5 2       # đỡ đầu bé
+04 IMG_2152.MOV   1.0  2.667
+05 IMG_2152.MOV   6.0  2.000  1.2 .5 .4
+X 06 fade 0.4
+06 IMG_2155.MOV   0.5  2.667  1.15 .5 .45     # mũ gấu, tựa tay
+07 IMG_2153.MOV   2.0  2.000
+08 IMG_2156.MOV   1.0  2.667                  # võng xanh
+09 IMG_2156.MOV   7.0  2.000  1.25 .5 .4
+X 10 fade 0.5
+P 10 8018 3.000 -1.5
+X 11 fade 0.5
+P 11 7992 3.333 1.5

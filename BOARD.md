@@ -13,6 +13,8 @@
 | 11 | Hậu trường 1 ngày ở studio (set gấu + bean bag) | Bản 2 — gửi trong chat | (không voice) | 37s: CHỈ chủ kênh (đồ xám) — mở rèm, dựng đèn, trải vải, dựng set gấu, cắm hoa (tua nhanh) → bé trên set gấu & bean bag → ảnh final 3513 (projects/11-bts-studio-day) |
 | 12 | Set gấu hồng: trống → có bé (POV) | Bản 4 — gửi trong chat | (không voice) | 15s: hook "POV: your baby's first teddy bear set 🧸" trên giường trống → chủ kênh chuẩn bị váy, mũ, vớ → quét sang bé ngủ → ảnh final 3513 (projects/12-teddy-before-after) |
 | 13 | Set bean bag (POV) | Bản 2 — gửi trong chat | (không voice) | 14s: hook "POV: your baby's first photoshoot 🤍" (chữ đậm) → vương miện + váy hồng vòng hoa trên bean bag → chữ cuối (projects/13-bean-bag) |
+| 14 | Set xanh: POV tạo dáng | Bản 1 — gửi trong chat | (không voice) | 26s: hook "POV: how we pose your little one 💙" trên cảnh tay chỉnh mũ gấu → set ngựa → mũ gấu → võng xanh → ảnh final 8018, 7992 (projects/14-blue-set-posing) |
+| 15 | Close enough: set mũ nồi + giường kem | Bản 1 — gửi trong chat | (không voice) | 20s: chữ "money can't buy happiness / but it can buy newborn photos / so… close enough 🤍" hiện dần trên khung kem → giường kem → ảnh final 8080, 8071, 8103 (projects/15-close-enough) |
 | P1–P3 | Post Instagram Christmas newborn (4:5) | Gửi trong chat | — | P1 carousel 5 ảnh "baby's first Christmas"; P2 carousel 2 ảnh twinkle; P3 ảnh đơn "bonnet or flower crown?" (chỉ set đỏ) (projects/07-posts-christmas-newborn) |
 | P7 | Post Instagram Christmas collage (4:5) | Bản 4 — ghép basic lưới 2×2 (post6), gửi trong chat | — | A: nền kem, 1 ảnh lớn + 2 nhỏ; B: 3 ảnh in viền trắng nghiêng trên nền đỏ mờ — "baby's first Christmas" (projects/07-posts-christmas-newborn, post4a/4b) |
 | P4–P6 | Post Instagram 1st birthday (4:5) | Gửi trong chat | — | P4 collage 5 ảnh "turning one"; P5 carousel 3 ảnh "first taste of cake 🎂"; P6 carousel 3 ảnh "wild one 🌿" — chỉ ảnh có bé (projects/09-posts-cake-smash) |
@@ -53,3 +55,5 @@
 | 13/12/2026 | dung-video | Video 12 bản 3: hook đổi thành "POV: your baby's first teddy bear set 🧸" |
 | 13/12/2026 | dung-video | Video 12 bản 4: ghép đoạn chủ kênh chuẩn bị váy, mũ, vớ (IMG_1452), 15s |
 | 14/12/2026 | dung-video | Video 13 bản 2: bỏ chữ "bean bag poses", hook đổi thành "POV: your baby's first photoshoot 🤍" |
+
+| 23/12/2026 | dung-video | Video 14 (set xanh POV tạo dáng) + Video 15 ("close enough") từ IMG_2151–2161 và 5 ảnh final |

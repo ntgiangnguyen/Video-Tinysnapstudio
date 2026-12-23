@@ -1,0 +1,12 @@
+# Video 15 — "money can't buy happiness… close enough": set mũ nồi + giường nhỏ kem. 90 bpm.
+01 IMG_2159.MOV   0.5  2.667  1.1 .5 .4       # HOOK chữ
+02 IMG_2157.MOV   0.3  2.667
+03 IMG_2158.MOV   8.6  2.000  1.15 .5 .4
+04 IMG_2160.MOV   1.0  2.667
+05 IMG_2161.MOV   2.0  2.667
+X 06 fade 0.5
+P 06 8080 3.000 -1.5
+X 07 fade 0.5
+P 07 8071 2.667 1.5
+X 08 fade 0.5
+P 08 8103 3.333 -1
