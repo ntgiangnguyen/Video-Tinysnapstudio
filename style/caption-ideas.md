@@ -15,6 +15,8 @@ Kho caption, câu hook và chữ trên video chủ kênh lưu để dùng sau. V
 | Video 11 BTS studio day | a little peek behind the scenes 🧸 |
 | Video 12 set gấu POV | from empty set to sweet dreams 🧸 |
 | Video 13 bean bag POV | little princess, first photoshoot 👑 |
+| Video 14 set xanh POV tạo dáng | the gentle art of newborn posing 💙 (đề xuất) |
+| Video 15 close enough | Would you agree? 😄🤍 Tag a mama who needs to see this. (**chủ kênh chọn**: kiểu câu hỏi kéo bình luận) |
 | Post Christmas lưới 2×2 | baby's first Christmas 🎄 · the sweetest gift this Christmas 🎁 · all I want for Christmas is you 🤍 · tiny, sleepy & merry ✨ |
 
 ## Kho câu ngắn theo chủ đề (1 dòng + emoji)
