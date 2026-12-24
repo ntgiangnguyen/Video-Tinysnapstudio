@@ -13,5 +13,5 @@ L = [(0.0, Y0, 84, "money can't buy"), (0.5, Y0 + 88, 84, "happiness"),
 BOX = el(-1, T1, 90, Y0 - 40, '<div style="width:900px;height:600px;border-radius:40px;background:rgba(246,240,232,.78)"></div>', cls="", w=900)
 E = [BOX] + [el(t, T1, 0, y, f'<div class="ttl" {S.format(fs)}>{txt}</div>', cls="soft c ink", w=1080) for t, y, fs, txt in L]
 E.append(el(TE + 0.2, DUR + 0.5, 0, 340, '<div class="ttl" style="font-size:84px;margin:0">Tiny Snaps Studio</div>'
-            '<div class="caps" style="font-size:26px">DM us to book your newborn session</div>', cls="soft c", w=1080))
+            '<div class="caps" style="font-size:26px">DM us to book your newborn session</div>', cls="soft c ink", w=1080))
 build(E, [], os.path.join(W, "overlay.html"))
