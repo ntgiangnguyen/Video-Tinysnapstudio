@@ -58,3 +58,4 @@
 
 | 23/12/2026 | dung-video | Video 14 (set xanh POV tạo dáng) + Video 15 ("close enough") từ IMG_2151–2161 và 5 ảnh final |
 | 24/12/2026 | dung-video | Video 14 & 15 bản 2: thêm ảnh final từ thư mục Final và Final portfolio |
+| 24/12/2026 | dung-video | 11 post newborn (mỗi ảnh final 1 post, không chữ): 4:5 cho ảnh dọc và ảnh bé nằm gọn, 3:2 cho 3 ảnh mũ nồi nằm dài (projects/16-posts-newborn-dec) |
